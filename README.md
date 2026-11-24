@@ -2,7 +2,7 @@
 
 Over-by-over analysis of one-day international (50-over) cricket matches. It compares teams, measures run rates in the powerplay, middle and death overs, shows when wickets fall, and draws run curves for every team and every match.
 
-**Live demo:** LIVE_DEMO_URL
+**Live demo:** https://mq-cricket-score-analysis.streamlit.app/
 
 ![Run curves](reports/figures/run_curves.png)
 
