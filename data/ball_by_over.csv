@@ -1,0 +1,2765 @@
+match_id,date,innings,batting_team,bowling_team,over,runs,wickets
+1,2024-01-05,1,England,South Africa,1,2,0
+1,2024-01-05,1,England,South Africa,2,6,0
+1,2024-01-05,1,England,South Africa,3,3,0
+1,2024-01-05,1,England,South Africa,4,7,0
+1,2024-01-05,1,England,South Africa,5,5,0
+1,2024-01-05,1,England,South Africa,6,8,0
+1,2024-01-05,1,England,South Africa,7,4,0
+1,2024-01-05,1,England,South Africa,8,8,0
+1,2024-01-05,1,England,South Africa,9,7,0
+1,2024-01-05,1,England,South Africa,10,4,0
+1,2024-01-05,1,England,South Africa,11,2,0
+1,2024-01-05,1,England,South Africa,12,8,0
+1,2024-01-05,1,England,South Africa,13,4,0
+1,2024-01-05,1,England,South Africa,14,4,0
+1,2024-01-05,1,England,South Africa,15,5,0
+1,2024-01-05,1,England,South Africa,16,8,0
+1,2024-01-05,1,England,South Africa,17,7,0
+1,2024-01-05,1,England,South Africa,18,9,0
+1,2024-01-05,1,England,South Africa,19,4,0
+1,2024-01-05,1,England,South Africa,20,8,0
+1,2024-01-05,1,England,South Africa,21,9,0
+1,2024-01-05,1,England,South Africa,22,1,0
+1,2024-01-05,1,England,South Africa,23,3,0
+1,2024-01-05,1,England,South Africa,24,2,0
+1,2024-01-05,1,England,South Africa,25,7,0
+1,2024-01-05,1,England,South Africa,26,4,0
+1,2024-01-05,1,England,South Africa,27,8,0
+1,2024-01-05,1,England,South Africa,28,7,0
+1,2024-01-05,1,England,South Africa,29,3,0
+1,2024-01-05,1,England,South Africa,30,5,0
+1,2024-01-05,1,England,South Africa,31,2,0
+1,2024-01-05,1,England,South Africa,32,5,0
+1,2024-01-05,1,England,South Africa,33,4,0
+1,2024-01-05,1,England,South Africa,34,3,0
+1,2024-01-05,1,England,South Africa,35,6,0
+1,2024-01-05,1,England,South Africa,36,7,0
+1,2024-01-05,1,England,South Africa,37,7,0
+1,2024-01-05,1,England,South Africa,38,11,0
+1,2024-01-05,1,England,South Africa,39,3,0
+1,2024-01-05,1,England,South Africa,40,8,0
+1,2024-01-05,1,England,South Africa,41,8,0
+1,2024-01-05,1,England,South Africa,42,8,0
+1,2024-01-05,1,England,South Africa,43,9,0
+1,2024-01-05,1,England,South Africa,44,4,1
+1,2024-01-05,1,England,South Africa,45,10,0
+1,2024-01-05,1,England,South Africa,46,8,1
+1,2024-01-05,1,England,South Africa,47,11,0
+1,2024-01-05,1,England,South Africa,48,8,0
+1,2024-01-05,1,England,South Africa,49,13,0
+1,2024-01-05,1,England,South Africa,50,5,1
+1,2024-01-05,2,South Africa,England,1,6,1
+1,2024-01-05,2,South Africa,England,2,5,0
+1,2024-01-05,2,South Africa,England,3,10,0
+1,2024-01-05,2,South Africa,England,4,8,0
+1,2024-01-05,2,South Africa,England,5,5,0
+1,2024-01-05,2,South Africa,England,6,8,0
+1,2024-01-05,2,South Africa,England,7,9,0
+1,2024-01-05,2,South Africa,England,8,5,0
+1,2024-01-05,2,South Africa,England,9,8,0
+1,2024-01-05,2,South Africa,England,10,6,0
+1,2024-01-05,2,South Africa,England,11,5,0
+1,2024-01-05,2,South Africa,England,12,5,0
+1,2024-01-05,2,South Africa,England,13,4,0
+1,2024-01-05,2,South Africa,England,14,9,0
+1,2024-01-05,2,South Africa,England,15,3,0
+1,2024-01-05,2,South Africa,England,16,3,0
+1,2024-01-05,2,South Africa,England,17,2,0
+1,2024-01-05,2,South Africa,England,18,3,0
+1,2024-01-05,2,South Africa,England,19,7,0
+1,2024-01-05,2,South Africa,England,20,6,0
+1,2024-01-05,2,South Africa,England,21,11,0
+1,2024-01-05,2,South Africa,England,22,5,0
+1,2024-01-05,2,South Africa,England,23,5,0
+1,2024-01-05,2,South Africa,England,24,2,0
+1,2024-01-05,2,South Africa,England,25,4,0
+1,2024-01-05,2,South Africa,England,26,5,0
+1,2024-01-05,2,South Africa,England,27,3,0
+1,2024-01-05,2,South Africa,England,28,8,0
+1,2024-01-05,2,South Africa,England,29,4,1
+1,2024-01-05,2,South Africa,England,30,6,0
+1,2024-01-05,2,South Africa,England,31,2,0
+1,2024-01-05,2,South Africa,England,32,2,0
+1,2024-01-05,2,South Africa,England,33,4,0
+1,2024-01-05,2,South Africa,England,34,7,0
+1,2024-01-05,2,South Africa,England,35,3,0
+1,2024-01-05,2,South Africa,England,36,4,0
+1,2024-01-05,2,South Africa,England,37,4,0
+1,2024-01-05,2,South Africa,England,38,7,0
+1,2024-01-05,2,South Africa,England,39,4,0
+1,2024-01-05,2,South Africa,England,40,6,0
+1,2024-01-05,2,South Africa,England,41,6,0
+1,2024-01-05,2,South Africa,England,42,7,0
+1,2024-01-05,2,South Africa,England,43,8,1
+1,2024-01-05,2,South Africa,England,44,6,0
+1,2024-01-05,2,South Africa,England,45,5,0
+1,2024-01-05,2,South Africa,England,46,10,0
+1,2024-01-05,2,South Africa,England,47,10,0
+1,2024-01-05,2,South Africa,England,48,7,0
+1,2024-01-05,2,South Africa,England,49,16,1
+1,2024-01-05,2,South Africa,England,50,7,1
+2,2024-01-08,1,England,Pakistan,1,5,0
+2,2024-01-08,1,England,Pakistan,2,4,0
+2,2024-01-08,1,England,Pakistan,3,3,0
+2,2024-01-08,1,England,Pakistan,4,4,1
+2,2024-01-08,1,England,Pakistan,5,7,0
+2,2024-01-08,1,England,Pakistan,6,4,0
+2,2024-01-08,1,England,Pakistan,7,3,0
+2,2024-01-08,1,England,Pakistan,8,3,0
+2,2024-01-08,1,England,Pakistan,9,1,1
+2,2024-01-08,1,England,Pakistan,10,3,0
+2,2024-01-08,1,England,Pakistan,11,1,0
+2,2024-01-08,1,England,Pakistan,12,3,0
+2,2024-01-08,1,England,Pakistan,13,5,0
+2,2024-01-08,1,England,Pakistan,14,5,1
+2,2024-01-08,1,England,Pakistan,15,5,0
+2,2024-01-08,1,England,Pakistan,16,7,0
+2,2024-01-08,1,England,Pakistan,17,6,1
+2,2024-01-08,1,England,Pakistan,18,1,1
+2,2024-01-08,1,England,Pakistan,19,3,2
+2,2024-01-08,1,England,Pakistan,20,6,0
+2,2024-01-08,1,England,Pakistan,21,1,0
+2,2024-01-08,1,England,Pakistan,22,4,0
+2,2024-01-08,1,England,Pakistan,23,2,0
+2,2024-01-08,1,England,Pakistan,24,4,1
+2,2024-01-08,1,England,Pakistan,25,5,0
+2,2024-01-08,1,England,Pakistan,26,3,0
+2,2024-01-08,1,England,Pakistan,27,3,0
+2,2024-01-08,1,England,Pakistan,28,7,1
+2,2024-01-08,1,England,Pakistan,29,6,0
+2,2024-01-08,1,England,Pakistan,30,3,0
+2,2024-01-08,1,England,Pakistan,31,2,0
+2,2024-01-08,1,England,Pakistan,32,4,0
+2,2024-01-08,1,England,Pakistan,33,6,0
+2,2024-01-08,1,England,Pakistan,34,3,1
+2,2024-01-08,2,Pakistan,England,1,2,0
+2,2024-01-08,2,Pakistan,England,2,3,0
+2,2024-01-08,2,Pakistan,England,3,4,0
+2,2024-01-08,2,Pakistan,England,4,5,0
+2,2024-01-08,2,Pakistan,England,5,8,0
+2,2024-01-08,2,Pakistan,England,6,7,0
+2,2024-01-08,2,Pakistan,England,7,6,0
+2,2024-01-08,2,Pakistan,England,8,2,0
+2,2024-01-08,2,Pakistan,England,9,6,0
+2,2024-01-08,2,Pakistan,England,10,6,1
+2,2024-01-08,2,Pakistan,England,11,3,0
+2,2024-01-08,2,Pakistan,England,12,4,0
+2,2024-01-08,2,Pakistan,England,13,9,0
+2,2024-01-08,2,Pakistan,England,14,4,1
+2,2024-01-08,2,Pakistan,England,15,6,0
+2,2024-01-08,2,Pakistan,England,16,4,0
+2,2024-01-08,2,Pakistan,England,17,8,0
+2,2024-01-08,2,Pakistan,England,18,6,0
+2,2024-01-08,2,Pakistan,England,19,4,1
+2,2024-01-08,2,Pakistan,England,20,4,0
+2,2024-01-08,2,Pakistan,England,21,5,0
+2,2024-01-08,2,Pakistan,England,22,5,0
+2,2024-01-08,2,Pakistan,England,23,4,0
+2,2024-01-08,2,Pakistan,England,24,6,0
+2,2024-01-08,2,Pakistan,England,25,9,0
+2,2024-01-08,2,Pakistan,England,26,7,2
+3,2024-01-11,1,Australia,Pakistan,1,4,0
+3,2024-01-11,1,Australia,Pakistan,2,4,0
+3,2024-01-11,1,Australia,Pakistan,3,5,0
+3,2024-01-11,1,Australia,Pakistan,4,3,1
+3,2024-01-11,1,Australia,Pakistan,5,6,0
+3,2024-01-11,1,Australia,Pakistan,6,3,0
+3,2024-01-11,1,Australia,Pakistan,7,9,0
+3,2024-01-11,1,Australia,Pakistan,8,5,0
+3,2024-01-11,1,Australia,Pakistan,9,9,0
+3,2024-01-11,1,Australia,Pakistan,10,7,0
+3,2024-01-11,1,Australia,Pakistan,11,6,0
+3,2024-01-11,1,Australia,Pakistan,12,7,0
+3,2024-01-11,1,Australia,Pakistan,13,6,0
+3,2024-01-11,1,Australia,Pakistan,14,8,0
+3,2024-01-11,1,Australia,Pakistan,15,2,0
+3,2024-01-11,1,Australia,Pakistan,16,3,1
+3,2024-01-11,1,Australia,Pakistan,17,4,0
+3,2024-01-11,1,Australia,Pakistan,18,3,0
+3,2024-01-11,1,Australia,Pakistan,19,6,0
+3,2024-01-11,1,Australia,Pakistan,20,10,0
+3,2024-01-11,1,Australia,Pakistan,21,4,0
+3,2024-01-11,1,Australia,Pakistan,22,6,0
+3,2024-01-11,1,Australia,Pakistan,23,4,0
+3,2024-01-11,1,Australia,Pakistan,24,11,0
+3,2024-01-11,1,Australia,Pakistan,25,4,0
+3,2024-01-11,1,Australia,Pakistan,26,6,0
+3,2024-01-11,1,Australia,Pakistan,27,7,0
+3,2024-01-11,1,Australia,Pakistan,28,5,1
+3,2024-01-11,1,Australia,Pakistan,29,5,0
+3,2024-01-11,1,Australia,Pakistan,30,7,0
+3,2024-01-11,1,Australia,Pakistan,31,3,0
+3,2024-01-11,1,Australia,Pakistan,32,2,0
+3,2024-01-11,1,Australia,Pakistan,33,8,0
+3,2024-01-11,1,Australia,Pakistan,34,2,0
+3,2024-01-11,1,Australia,Pakistan,35,8,0
+3,2024-01-11,1,Australia,Pakistan,36,4,0
+3,2024-01-11,1,Australia,Pakistan,37,3,0
+3,2024-01-11,1,Australia,Pakistan,38,4,1
+3,2024-01-11,1,Australia,Pakistan,39,5,0
+3,2024-01-11,1,Australia,Pakistan,40,4,0
+3,2024-01-11,1,Australia,Pakistan,41,11,0
+3,2024-01-11,1,Australia,Pakistan,42,5,0
+3,2024-01-11,1,Australia,Pakistan,43,6,0
+3,2024-01-11,1,Australia,Pakistan,44,9,1
+3,2024-01-11,1,Australia,Pakistan,45,9,0
+3,2024-01-11,1,Australia,Pakistan,46,7,1
+3,2024-01-11,1,Australia,Pakistan,47,4,0
+3,2024-01-11,1,Australia,Pakistan,48,10,0
+3,2024-01-11,1,Australia,Pakistan,49,6,0
+3,2024-01-11,1,Australia,Pakistan,50,13,0
+3,2024-01-11,2,Pakistan,Australia,1,2,0
+3,2024-01-11,2,Pakistan,Australia,2,5,0
+3,2024-01-11,2,Pakistan,Australia,3,4,0
+3,2024-01-11,2,Pakistan,Australia,4,6,1
+3,2024-01-11,2,Pakistan,Australia,5,4,0
+3,2024-01-11,2,Pakistan,Australia,6,3,0
+3,2024-01-11,2,Pakistan,Australia,7,1,1
+3,2024-01-11,2,Pakistan,Australia,8,4,0
+3,2024-01-11,2,Pakistan,Australia,9,6,0
+3,2024-01-11,2,Pakistan,Australia,10,6,0
+3,2024-01-11,2,Pakistan,Australia,11,3,0
+3,2024-01-11,2,Pakistan,Australia,12,4,0
+3,2024-01-11,2,Pakistan,Australia,13,5,0
+3,2024-01-11,2,Pakistan,Australia,14,6,0
+3,2024-01-11,2,Pakistan,Australia,15,2,0
+3,2024-01-11,2,Pakistan,Australia,16,3,0
+3,2024-01-11,2,Pakistan,Australia,17,6,0
+3,2024-01-11,2,Pakistan,Australia,18,3,0
+3,2024-01-11,2,Pakistan,Australia,19,6,1
+3,2024-01-11,2,Pakistan,Australia,20,6,0
+3,2024-01-11,2,Pakistan,Australia,21,2,0
+3,2024-01-11,2,Pakistan,Australia,22,1,0
+3,2024-01-11,2,Pakistan,Australia,23,5,0
+3,2024-01-11,2,Pakistan,Australia,24,7,0
+3,2024-01-11,2,Pakistan,Australia,25,5,0
+3,2024-01-11,2,Pakistan,Australia,26,3,0
+3,2024-01-11,2,Pakistan,Australia,27,1,0
+3,2024-01-11,2,Pakistan,Australia,28,4,0
+3,2024-01-11,2,Pakistan,Australia,29,4,0
+3,2024-01-11,2,Pakistan,Australia,30,6,0
+3,2024-01-11,2,Pakistan,Australia,31,6,0
+3,2024-01-11,2,Pakistan,Australia,32,8,0
+3,2024-01-11,2,Pakistan,Australia,33,2,1
+3,2024-01-11,2,Pakistan,Australia,34,7,0
+3,2024-01-11,2,Pakistan,Australia,35,7,0
+3,2024-01-11,2,Pakistan,Australia,36,4,1
+3,2024-01-11,2,Pakistan,Australia,37,5,0
+3,2024-01-11,2,Pakistan,Australia,38,7,0
+3,2024-01-11,2,Pakistan,Australia,39,0,0
+3,2024-01-11,2,Pakistan,Australia,40,3,0
+3,2024-01-11,2,Pakistan,Australia,41,9,0
+3,2024-01-11,2,Pakistan,Australia,42,8,0
+3,2024-01-11,2,Pakistan,Australia,43,12,0
+3,2024-01-11,2,Pakistan,Australia,44,6,1
+3,2024-01-11,2,Pakistan,Australia,45,10,1
+3,2024-01-11,2,Pakistan,Australia,46,6,0
+3,2024-01-11,2,Pakistan,Australia,47,8,0
+3,2024-01-11,2,Pakistan,Australia,48,5,0
+3,2024-01-11,2,Pakistan,Australia,49,14,0
+3,2024-01-11,2,Pakistan,Australia,50,3,0
+4,2024-01-14,1,Pakistan,South Africa,1,2,0
+4,2024-01-14,1,Pakistan,South Africa,2,5,0
+4,2024-01-14,1,Pakistan,South Africa,3,8,0
+4,2024-01-14,1,Pakistan,South Africa,4,4,1
+4,2024-01-14,1,Pakistan,South Africa,5,8,0
+4,2024-01-14,1,Pakistan,South Africa,6,4,0
+4,2024-01-14,1,Pakistan,South Africa,7,4,0
+4,2024-01-14,1,Pakistan,South Africa,8,5,0
+4,2024-01-14,1,Pakistan,South Africa,9,3,0
+4,2024-01-14,1,Pakistan,South Africa,10,2,0
+4,2024-01-14,1,Pakistan,South Africa,11,5,0
+4,2024-01-14,1,Pakistan,South Africa,12,3,0
+4,2024-01-14,1,Pakistan,South Africa,13,4,0
+4,2024-01-14,1,Pakistan,South Africa,14,2,0
+4,2024-01-14,1,Pakistan,South Africa,15,5,1
+4,2024-01-14,1,Pakistan,South Africa,16,9,0
+4,2024-01-14,1,Pakistan,South Africa,17,3,0
+4,2024-01-14,1,Pakistan,South Africa,18,4,0
+4,2024-01-14,1,Pakistan,South Africa,19,4,0
+4,2024-01-14,1,Pakistan,South Africa,20,8,0
+4,2024-01-14,1,Pakistan,South Africa,21,1,0
+4,2024-01-14,1,Pakistan,South Africa,22,5,0
+4,2024-01-14,1,Pakistan,South Africa,23,5,0
+4,2024-01-14,1,Pakistan,South Africa,24,5,0
+4,2024-01-14,1,Pakistan,South Africa,25,7,2
+4,2024-01-14,1,Pakistan,South Africa,26,6,0
+4,2024-01-14,1,Pakistan,South Africa,27,7,0
+4,2024-01-14,1,Pakistan,South Africa,28,1,0
+4,2024-01-14,1,Pakistan,South Africa,29,7,0
+4,2024-01-14,1,Pakistan,South Africa,30,8,0
+4,2024-01-14,1,Pakistan,South Africa,31,2,0
+4,2024-01-14,1,Pakistan,South Africa,32,2,0
+4,2024-01-14,1,Pakistan,South Africa,33,2,0
+4,2024-01-14,1,Pakistan,South Africa,34,5,0
+4,2024-01-14,1,Pakistan,South Africa,35,6,2
+4,2024-01-14,1,Pakistan,South Africa,36,4,0
+4,2024-01-14,1,Pakistan,South Africa,37,1,0
+4,2024-01-14,1,Pakistan,South Africa,38,1,0
+4,2024-01-14,1,Pakistan,South Africa,39,6,0
+4,2024-01-14,1,Pakistan,South Africa,40,8,1
+4,2024-01-14,1,Pakistan,South Africa,41,4,0
+4,2024-01-14,1,Pakistan,South Africa,42,8,0
+4,2024-01-14,1,Pakistan,South Africa,43,6,0
+4,2024-01-14,1,Pakistan,South Africa,44,2,1
+4,2024-01-14,1,Pakistan,South Africa,45,6,1
+4,2024-01-14,1,Pakistan,South Africa,46,6,1
+4,2024-01-14,2,South Africa,Pakistan,1,3,0
+4,2024-01-14,2,South Africa,Pakistan,2,6,0
+4,2024-01-14,2,South Africa,Pakistan,3,5,0
+4,2024-01-14,2,South Africa,Pakistan,4,6,2
+4,2024-01-14,2,South Africa,Pakistan,5,6,0
+4,2024-01-14,2,South Africa,Pakistan,6,10,0
+4,2024-01-14,2,South Africa,Pakistan,7,4,0
+4,2024-01-14,2,South Africa,Pakistan,8,6,0
+4,2024-01-14,2,South Africa,Pakistan,9,6,0
+4,2024-01-14,2,South Africa,Pakistan,10,2,0
+4,2024-01-14,2,South Africa,Pakistan,11,10,0
+4,2024-01-14,2,South Africa,Pakistan,12,4,0
+4,2024-01-14,2,South Africa,Pakistan,13,6,0
+4,2024-01-14,2,South Africa,Pakistan,14,10,0
+4,2024-01-14,2,South Africa,Pakistan,15,7,0
+4,2024-01-14,2,South Africa,Pakistan,16,3,0
+4,2024-01-14,2,South Africa,Pakistan,17,3,0
+4,2024-01-14,2,South Africa,Pakistan,18,8,0
+4,2024-01-14,2,South Africa,Pakistan,19,11,0
+4,2024-01-14,2,South Africa,Pakistan,20,5,0
+4,2024-01-14,2,South Africa,Pakistan,21,3,0
+4,2024-01-14,2,South Africa,Pakistan,22,5,0
+4,2024-01-14,2,South Africa,Pakistan,23,3,0
+4,2024-01-14,2,South Africa,Pakistan,24,8,0
+4,2024-01-14,2,South Africa,Pakistan,25,2,0
+4,2024-01-14,2,South Africa,Pakistan,26,9,0
+4,2024-01-14,2,South Africa,Pakistan,27,9,0
+4,2024-01-14,2,South Africa,Pakistan,28,7,0
+4,2024-01-14,2,South Africa,Pakistan,29,8,0
+4,2024-01-14,2,South Africa,Pakistan,30,5,0
+4,2024-01-14,2,South Africa,Pakistan,31,3,0
+4,2024-01-14,2,South Africa,Pakistan,32,8,0
+4,2024-01-14,2,South Africa,Pakistan,33,4,0
+4,2024-01-14,2,South Africa,Pakistan,34,8,0
+4,2024-01-14,2,South Africa,Pakistan,35,7,0
+4,2024-01-14,2,South Africa,Pakistan,36,6,0
+5,2024-01-17,1,New Zealand,England,1,4,0
+5,2024-01-17,1,New Zealand,England,2,8,0
+5,2024-01-17,1,New Zealand,England,3,4,0
+5,2024-01-17,1,New Zealand,England,4,6,0
+5,2024-01-17,1,New Zealand,England,5,4,0
+5,2024-01-17,1,New Zealand,England,6,5,0
+5,2024-01-17,1,New Zealand,England,7,5,0
+5,2024-01-17,1,New Zealand,England,8,5,0
+5,2024-01-17,1,New Zealand,England,9,5,0
+5,2024-01-17,1,New Zealand,England,10,4,0
+5,2024-01-17,1,New Zealand,England,11,5,0
+5,2024-01-17,1,New Zealand,England,12,1,1
+5,2024-01-17,1,New Zealand,England,13,5,0
+5,2024-01-17,1,New Zealand,England,14,7,0
+5,2024-01-17,1,New Zealand,England,15,2,0
+5,2024-01-17,1,New Zealand,England,16,2,0
+5,2024-01-17,1,New Zealand,England,17,7,0
+5,2024-01-17,1,New Zealand,England,18,5,0
+5,2024-01-17,1,New Zealand,England,19,11,0
+5,2024-01-17,1,New Zealand,England,20,6,0
+5,2024-01-17,1,New Zealand,England,21,6,0
+5,2024-01-17,1,New Zealand,England,22,4,0
+5,2024-01-17,1,New Zealand,England,23,4,0
+5,2024-01-17,1,New Zealand,England,24,3,0
+5,2024-01-17,1,New Zealand,England,25,5,1
+5,2024-01-17,1,New Zealand,England,26,7,0
+5,2024-01-17,1,New Zealand,England,27,8,0
+5,2024-01-17,1,New Zealand,England,28,2,0
+5,2024-01-17,1,New Zealand,England,29,3,0
+5,2024-01-17,1,New Zealand,England,30,6,0
+5,2024-01-17,1,New Zealand,England,31,5,0
+5,2024-01-17,1,New Zealand,England,32,2,0
+5,2024-01-17,1,New Zealand,England,33,9,0
+5,2024-01-17,1,New Zealand,England,34,3,0
+5,2024-01-17,1,New Zealand,England,35,6,0
+5,2024-01-17,1,New Zealand,England,36,10,0
+5,2024-01-17,1,New Zealand,England,37,4,0
+5,2024-01-17,1,New Zealand,England,38,2,0
+5,2024-01-17,1,New Zealand,England,39,4,0
+5,2024-01-17,1,New Zealand,England,40,5,0
+5,2024-01-17,1,New Zealand,England,41,5,0
+5,2024-01-17,1,New Zealand,England,42,8,1
+5,2024-01-17,1,New Zealand,England,43,10,0
+5,2024-01-17,1,New Zealand,England,44,9,0
+5,2024-01-17,1,New Zealand,England,45,13,0
+5,2024-01-17,1,New Zealand,England,46,9,1
+5,2024-01-17,1,New Zealand,England,47,5,1
+5,2024-01-17,1,New Zealand,England,48,9,0
+5,2024-01-17,1,New Zealand,England,49,7,2
+5,2024-01-17,1,New Zealand,England,50,5,0
+5,2024-01-17,2,England,New Zealand,1,4,0
+5,2024-01-17,2,England,New Zealand,2,5,0
+5,2024-01-17,2,England,New Zealand,3,2,0
+5,2024-01-17,2,England,New Zealand,4,10,0
+5,2024-01-17,2,England,New Zealand,5,5,0
+5,2024-01-17,2,England,New Zealand,6,7,1
+5,2024-01-17,2,England,New Zealand,7,6,0
+5,2024-01-17,2,England,New Zealand,8,5,0
+5,2024-01-17,2,England,New Zealand,9,5,0
+5,2024-01-17,2,England,New Zealand,10,7,0
+5,2024-01-17,2,England,New Zealand,11,7,0
+5,2024-01-17,2,England,New Zealand,12,6,0
+5,2024-01-17,2,England,New Zealand,13,5,0
+5,2024-01-17,2,England,New Zealand,14,7,0
+5,2024-01-17,2,England,New Zealand,15,7,0
+5,2024-01-17,2,England,New Zealand,16,1,0
+5,2024-01-17,2,England,New Zealand,17,6,0
+5,2024-01-17,2,England,New Zealand,18,2,0
+5,2024-01-17,2,England,New Zealand,19,4,0
+5,2024-01-17,2,England,New Zealand,20,4,1
+5,2024-01-17,2,England,New Zealand,21,3,1
+5,2024-01-17,2,England,New Zealand,22,4,0
+5,2024-01-17,2,England,New Zealand,23,2,0
+5,2024-01-17,2,England,New Zealand,24,6,0
+5,2024-01-17,2,England,New Zealand,25,5,0
+5,2024-01-17,2,England,New Zealand,26,4,0
+5,2024-01-17,2,England,New Zealand,27,7,0
+5,2024-01-17,2,England,New Zealand,28,5,0
+5,2024-01-17,2,England,New Zealand,29,3,0
+5,2024-01-17,2,England,New Zealand,30,4,0
+5,2024-01-17,2,England,New Zealand,31,9,0
+5,2024-01-17,2,England,New Zealand,32,7,0
+5,2024-01-17,2,England,New Zealand,33,4,1
+5,2024-01-17,2,England,New Zealand,34,3,0
+5,2024-01-17,2,England,New Zealand,35,7,0
+5,2024-01-17,2,England,New Zealand,36,5,0
+5,2024-01-17,2,England,New Zealand,37,3,0
+5,2024-01-17,2,England,New Zealand,38,5,1
+5,2024-01-17,2,England,New Zealand,39,3,0
+5,2024-01-17,2,England,New Zealand,40,4,0
+5,2024-01-17,2,England,New Zealand,41,12,0
+5,2024-01-17,2,England,New Zealand,42,10,0
+5,2024-01-17,2,England,New Zealand,43,5,0
+5,2024-01-17,2,England,New Zealand,44,10,0
+5,2024-01-17,2,England,New Zealand,45,8,0
+5,2024-01-17,2,England,New Zealand,46,6,0
+5,2024-01-17,2,England,New Zealand,47,11,0
+5,2024-01-17,2,England,New Zealand,48,13,0
+5,2024-01-17,2,England,New Zealand,49,11,0
+6,2024-01-20,1,New Zealand,Pakistan,1,11,0
+6,2024-01-20,1,New Zealand,Pakistan,2,8,0
+6,2024-01-20,1,New Zealand,Pakistan,3,6,0
+6,2024-01-20,1,New Zealand,Pakistan,4,6,0
+6,2024-01-20,1,New Zealand,Pakistan,5,4,0
+6,2024-01-20,1,New Zealand,Pakistan,6,5,0
+6,2024-01-20,1,New Zealand,Pakistan,7,5,1
+6,2024-01-20,1,New Zealand,Pakistan,8,8,0
+6,2024-01-20,1,New Zealand,Pakistan,9,8,0
+6,2024-01-20,1,New Zealand,Pakistan,10,4,0
+6,2024-01-20,1,New Zealand,Pakistan,11,6,0
+6,2024-01-20,1,New Zealand,Pakistan,12,4,0
+6,2024-01-20,1,New Zealand,Pakistan,13,7,0
+6,2024-01-20,1,New Zealand,Pakistan,14,4,0
+6,2024-01-20,1,New Zealand,Pakistan,15,3,0
+6,2024-01-20,1,New Zealand,Pakistan,16,3,0
+6,2024-01-20,1,New Zealand,Pakistan,17,4,0
+6,2024-01-20,1,New Zealand,Pakistan,18,9,1
+6,2024-01-20,1,New Zealand,Pakistan,19,3,1
+6,2024-01-20,1,New Zealand,Pakistan,20,5,0
+6,2024-01-20,1,New Zealand,Pakistan,21,5,0
+6,2024-01-20,1,New Zealand,Pakistan,22,3,0
+6,2024-01-20,1,New Zealand,Pakistan,23,3,0
+6,2024-01-20,1,New Zealand,Pakistan,24,5,0
+6,2024-01-20,1,New Zealand,Pakistan,25,3,0
+6,2024-01-20,1,New Zealand,Pakistan,26,5,0
+6,2024-01-20,1,New Zealand,Pakistan,27,4,0
+6,2024-01-20,1,New Zealand,Pakistan,28,2,0
+6,2024-01-20,1,New Zealand,Pakistan,29,10,0
+6,2024-01-20,1,New Zealand,Pakistan,30,4,0
+6,2024-01-20,1,New Zealand,Pakistan,31,3,0
+6,2024-01-20,1,New Zealand,Pakistan,32,3,0
+6,2024-01-20,1,New Zealand,Pakistan,33,8,0
+6,2024-01-20,1,New Zealand,Pakistan,34,7,0
+6,2024-01-20,1,New Zealand,Pakistan,35,7,0
+6,2024-01-20,1,New Zealand,Pakistan,36,10,0
+6,2024-01-20,1,New Zealand,Pakistan,37,4,0
+6,2024-01-20,1,New Zealand,Pakistan,38,4,0
+6,2024-01-20,1,New Zealand,Pakistan,39,4,0
+6,2024-01-20,1,New Zealand,Pakistan,40,6,1
+6,2024-01-20,1,New Zealand,Pakistan,41,9,0
+6,2024-01-20,1,New Zealand,Pakistan,42,11,1
+6,2024-01-20,1,New Zealand,Pakistan,43,8,0
+6,2024-01-20,1,New Zealand,Pakistan,44,7,0
+6,2024-01-20,1,New Zealand,Pakistan,45,7,0
+6,2024-01-20,1,New Zealand,Pakistan,46,5,0
+6,2024-01-20,1,New Zealand,Pakistan,47,6,0
+6,2024-01-20,1,New Zealand,Pakistan,48,7,0
+6,2024-01-20,1,New Zealand,Pakistan,49,9,0
+6,2024-01-20,1,New Zealand,Pakistan,50,8,0
+6,2024-01-20,2,Pakistan,New Zealand,1,5,1
+6,2024-01-20,2,Pakistan,New Zealand,2,5,1
+6,2024-01-20,2,Pakistan,New Zealand,3,7,0
+6,2024-01-20,2,Pakistan,New Zealand,4,4,0
+6,2024-01-20,2,Pakistan,New Zealand,5,3,0
+6,2024-01-20,2,Pakistan,New Zealand,6,7,0
+6,2024-01-20,2,Pakistan,New Zealand,7,4,0
+6,2024-01-20,2,Pakistan,New Zealand,8,3,0
+6,2024-01-20,2,Pakistan,New Zealand,9,4,0
+6,2024-01-20,2,Pakistan,New Zealand,10,5,0
+6,2024-01-20,2,Pakistan,New Zealand,11,5,0
+6,2024-01-20,2,Pakistan,New Zealand,12,6,0
+6,2024-01-20,2,Pakistan,New Zealand,13,4,0
+6,2024-01-20,2,Pakistan,New Zealand,14,4,0
+6,2024-01-20,2,Pakistan,New Zealand,15,4,0
+6,2024-01-20,2,Pakistan,New Zealand,16,2,0
+6,2024-01-20,2,Pakistan,New Zealand,17,8,0
+6,2024-01-20,2,Pakistan,New Zealand,18,2,0
+6,2024-01-20,2,Pakistan,New Zealand,19,3,0
+6,2024-01-20,2,Pakistan,New Zealand,20,4,0
+6,2024-01-20,2,Pakistan,New Zealand,21,2,0
+6,2024-01-20,2,Pakistan,New Zealand,22,7,0
+6,2024-01-20,2,Pakistan,New Zealand,23,5,0
+6,2024-01-20,2,Pakistan,New Zealand,24,2,0
+6,2024-01-20,2,Pakistan,New Zealand,25,4,0
+6,2024-01-20,2,Pakistan,New Zealand,26,4,0
+6,2024-01-20,2,Pakistan,New Zealand,27,3,0
+6,2024-01-20,2,Pakistan,New Zealand,28,5,0
+6,2024-01-20,2,Pakistan,New Zealand,29,5,0
+6,2024-01-20,2,Pakistan,New Zealand,30,5,0
+6,2024-01-20,2,Pakistan,New Zealand,31,4,0
+6,2024-01-20,2,Pakistan,New Zealand,32,6,0
+6,2024-01-20,2,Pakistan,New Zealand,33,4,0
+6,2024-01-20,2,Pakistan,New Zealand,34,5,1
+6,2024-01-20,2,Pakistan,New Zealand,35,3,0
+6,2024-01-20,2,Pakistan,New Zealand,36,5,0
+6,2024-01-20,2,Pakistan,New Zealand,37,3,0
+6,2024-01-20,2,Pakistan,New Zealand,38,6,0
+6,2024-01-20,2,Pakistan,New Zealand,39,4,0
+6,2024-01-20,2,Pakistan,New Zealand,40,5,0
+6,2024-01-20,2,Pakistan,New Zealand,41,11,0
+6,2024-01-20,2,Pakistan,New Zealand,42,7,0
+6,2024-01-20,2,Pakistan,New Zealand,43,9,1
+6,2024-01-20,2,Pakistan,New Zealand,44,6,0
+6,2024-01-20,2,Pakistan,New Zealand,45,5,0
+6,2024-01-20,2,Pakistan,New Zealand,46,10,0
+6,2024-01-20,2,Pakistan,New Zealand,47,6,0
+6,2024-01-20,2,Pakistan,New Zealand,48,5,0
+6,2024-01-20,2,Pakistan,New Zealand,49,6,0
+6,2024-01-20,2,Pakistan,New Zealand,50,4,0
+7,2024-01-23,1,South Africa,England,1,6,0
+7,2024-01-23,1,South Africa,England,2,7,0
+7,2024-01-23,1,South Africa,England,3,5,0
+7,2024-01-23,1,South Africa,England,4,8,0
+7,2024-01-23,1,South Africa,England,5,6,1
+7,2024-01-23,1,South Africa,England,6,6,0
+7,2024-01-23,1,South Africa,England,7,4,0
+7,2024-01-23,1,South Africa,England,8,7,0
+7,2024-01-23,1,South Africa,England,9,3,0
+7,2024-01-23,1,South Africa,England,10,2,0
+7,2024-01-23,1,South Africa,England,11,5,0
+7,2024-01-23,1,South Africa,England,12,2,0
+7,2024-01-23,1,South Africa,England,13,6,0
+7,2024-01-23,1,South Africa,England,14,2,0
+7,2024-01-23,1,South Africa,England,15,5,0
+7,2024-01-23,1,South Africa,England,16,3,1
+7,2024-01-23,1,South Africa,England,17,2,0
+7,2024-01-23,1,South Africa,England,18,3,0
+7,2024-01-23,1,South Africa,England,19,3,0
+7,2024-01-23,1,South Africa,England,20,5,0
+7,2024-01-23,1,South Africa,England,21,3,0
+7,2024-01-23,1,South Africa,England,22,4,1
+7,2024-01-23,1,South Africa,England,23,4,0
+7,2024-01-23,1,South Africa,England,24,6,0
+7,2024-01-23,1,South Africa,England,25,5,1
+7,2024-01-23,1,South Africa,England,26,3,0
+7,2024-01-23,1,South Africa,England,27,5,1
+7,2024-01-23,1,South Africa,England,28,3,0
+7,2024-01-23,1,South Africa,England,29,5,0
+7,2024-01-23,1,South Africa,England,30,6,0
+7,2024-01-23,1,South Africa,England,31,6,0
+7,2024-01-23,1,South Africa,England,32,4,0
+7,2024-01-23,1,South Africa,England,33,6,0
+7,2024-01-23,1,South Africa,England,34,6,0
+7,2024-01-23,1,South Africa,England,35,5,0
+7,2024-01-23,1,South Africa,England,36,4,0
+7,2024-01-23,1,South Africa,England,37,1,1
+7,2024-01-23,1,South Africa,England,38,2,0
+7,2024-01-23,1,South Africa,England,39,2,1
+7,2024-01-23,1,South Africa,England,40,5,0
+7,2024-01-23,1,South Africa,England,41,7,0
+7,2024-01-23,1,South Africa,England,42,8,1
+7,2024-01-23,1,South Africa,England,43,7,1
+7,2024-01-23,1,South Africa,England,44,6,0
+7,2024-01-23,1,South Africa,England,45,6,1
+7,2024-01-23,2,England,South Africa,1,3,0
+7,2024-01-23,2,England,South Africa,2,1,0
+7,2024-01-23,2,England,South Africa,3,6,0
+7,2024-01-23,2,England,South Africa,4,3,0
+7,2024-01-23,2,England,South Africa,5,6,0
+7,2024-01-23,2,England,South Africa,6,5,0
+7,2024-01-23,2,England,South Africa,7,5,0
+7,2024-01-23,2,England,South Africa,8,5,0
+7,2024-01-23,2,England,South Africa,9,3,0
+7,2024-01-23,2,England,South Africa,10,4,0
+7,2024-01-23,2,England,South Africa,11,3,0
+7,2024-01-23,2,England,South Africa,12,4,0
+7,2024-01-23,2,England,South Africa,13,2,0
+7,2024-01-23,2,England,South Africa,14,4,0
+7,2024-01-23,2,England,South Africa,15,5,0
+7,2024-01-23,2,England,South Africa,16,3,0
+7,2024-01-23,2,England,South Africa,17,3,1
+7,2024-01-23,2,England,South Africa,18,5,0
+7,2024-01-23,2,England,South Africa,19,7,0
+7,2024-01-23,2,England,South Africa,20,5,1
+7,2024-01-23,2,England,South Africa,21,2,0
+7,2024-01-23,2,England,South Africa,22,8,0
+7,2024-01-23,2,England,South Africa,23,5,1
+7,2024-01-23,2,England,South Africa,24,9,0
+7,2024-01-23,2,England,South Africa,25,8,0
+7,2024-01-23,2,England,South Africa,26,8,0
+7,2024-01-23,2,England,South Africa,27,9,0
+7,2024-01-23,2,England,South Africa,28,7,0
+7,2024-01-23,2,England,South Africa,29,6,0
+7,2024-01-23,2,England,South Africa,30,9,0
+7,2024-01-23,2,England,South Africa,31,6,0
+7,2024-01-23,2,England,South Africa,32,1,0
+7,2024-01-23,2,England,South Africa,33,2,0
+7,2024-01-23,2,England,South Africa,34,2,0
+7,2024-01-23,2,England,South Africa,35,5,0
+7,2024-01-23,2,England,South Africa,36,5,0
+7,2024-01-23,2,England,South Africa,37,3,0
+7,2024-01-23,2,England,South Africa,38,4,0
+7,2024-01-23,2,England,South Africa,39,3,0
+7,2024-01-23,2,England,South Africa,40,6,0
+7,2024-01-23,2,England,South Africa,41,7,2
+7,2024-01-23,2,England,South Africa,42,10,0
+7,2024-01-23,2,England,South Africa,43,5,0
+8,2024-01-26,1,Australia,New Zealand,1,5,0
+8,2024-01-26,1,Australia,New Zealand,2,3,0
+8,2024-01-26,1,Australia,New Zealand,3,3,0
+8,2024-01-26,1,Australia,New Zealand,4,6,0
+8,2024-01-26,1,Australia,New Zealand,5,6,0
+8,2024-01-26,1,Australia,New Zealand,6,6,0
+8,2024-01-26,1,Australia,New Zealand,7,10,0
+8,2024-01-26,1,Australia,New Zealand,8,6,0
+8,2024-01-26,1,Australia,New Zealand,9,5,0
+8,2024-01-26,1,Australia,New Zealand,10,7,1
+8,2024-01-26,1,Australia,New Zealand,11,9,0
+8,2024-01-26,1,Australia,New Zealand,12,11,0
+8,2024-01-26,1,Australia,New Zealand,13,3,0
+8,2024-01-26,1,Australia,New Zealand,14,4,0
+8,2024-01-26,1,Australia,New Zealand,15,5,0
+8,2024-01-26,1,Australia,New Zealand,16,8,0
+8,2024-01-26,1,Australia,New Zealand,17,1,0
+8,2024-01-26,1,Australia,New Zealand,18,7,1
+8,2024-01-26,1,Australia,New Zealand,19,4,0
+8,2024-01-26,1,Australia,New Zealand,20,1,0
+8,2024-01-26,1,Australia,New Zealand,21,3,0
+8,2024-01-26,1,Australia,New Zealand,22,6,0
+8,2024-01-26,1,Australia,New Zealand,23,8,0
+8,2024-01-26,1,Australia,New Zealand,24,4,0
+8,2024-01-26,1,Australia,New Zealand,25,4,0
+8,2024-01-26,1,Australia,New Zealand,26,2,0
+8,2024-01-26,1,Australia,New Zealand,27,5,0
+8,2024-01-26,1,Australia,New Zealand,28,5,0
+8,2024-01-26,1,Australia,New Zealand,29,8,0
+8,2024-01-26,1,Australia,New Zealand,30,8,0
+8,2024-01-26,1,Australia,New Zealand,31,8,0
+8,2024-01-26,1,Australia,New Zealand,32,1,0
+8,2024-01-26,1,Australia,New Zealand,33,7,0
+8,2024-01-26,1,Australia,New Zealand,34,4,2
+8,2024-01-26,1,Australia,New Zealand,35,8,0
+8,2024-01-26,1,Australia,New Zealand,36,2,0
+8,2024-01-26,1,Australia,New Zealand,37,6,0
+8,2024-01-26,1,Australia,New Zealand,38,6,0
+8,2024-01-26,1,Australia,New Zealand,39,7,0
+8,2024-01-26,1,Australia,New Zealand,40,8,1
+8,2024-01-26,1,Australia,New Zealand,41,8,0
+8,2024-01-26,1,Australia,New Zealand,42,7,1
+8,2024-01-26,1,Australia,New Zealand,43,9,0
+8,2024-01-26,1,Australia,New Zealand,44,10,1
+8,2024-01-26,1,Australia,New Zealand,45,8,0
+8,2024-01-26,1,Australia,New Zealand,46,8,0
+8,2024-01-26,1,Australia,New Zealand,47,12,1
+8,2024-01-26,1,Australia,New Zealand,48,5,0
+8,2024-01-26,1,Australia,New Zealand,49,5,0
+8,2024-01-26,1,Australia,New Zealand,50,3,0
+8,2024-01-26,2,New Zealand,Australia,1,3,0
+8,2024-01-26,2,New Zealand,Australia,2,3,0
+8,2024-01-26,2,New Zealand,Australia,3,11,0
+8,2024-01-26,2,New Zealand,Australia,4,3,0
+8,2024-01-26,2,New Zealand,Australia,5,3,0
+8,2024-01-26,2,New Zealand,Australia,6,2,0
+8,2024-01-26,2,New Zealand,Australia,7,5,0
+8,2024-01-26,2,New Zealand,Australia,8,3,0
+8,2024-01-26,2,New Zealand,Australia,9,5,0
+8,2024-01-26,2,New Zealand,Australia,10,1,0
+8,2024-01-26,2,New Zealand,Australia,11,6,0
+8,2024-01-26,2,New Zealand,Australia,12,3,0
+8,2024-01-26,2,New Zealand,Australia,13,6,1
+8,2024-01-26,2,New Zealand,Australia,14,7,0
+8,2024-01-26,2,New Zealand,Australia,15,2,0
+8,2024-01-26,2,New Zealand,Australia,16,3,1
+8,2024-01-26,2,New Zealand,Australia,17,3,0
+8,2024-01-26,2,New Zealand,Australia,18,5,0
+8,2024-01-26,2,New Zealand,Australia,19,7,0
+8,2024-01-26,2,New Zealand,Australia,20,4,0
+8,2024-01-26,2,New Zealand,Australia,21,9,0
+8,2024-01-26,2,New Zealand,Australia,22,5,1
+8,2024-01-26,2,New Zealand,Australia,23,6,0
+8,2024-01-26,2,New Zealand,Australia,24,4,0
+8,2024-01-26,2,New Zealand,Australia,25,5,0
+8,2024-01-26,2,New Zealand,Australia,26,5,0
+8,2024-01-26,2,New Zealand,Australia,27,6,0
+8,2024-01-26,2,New Zealand,Australia,28,3,0
+8,2024-01-26,2,New Zealand,Australia,29,12,0
+8,2024-01-26,2,New Zealand,Australia,30,8,0
+8,2024-01-26,2,New Zealand,Australia,31,10,0
+8,2024-01-26,2,New Zealand,Australia,32,5,0
+8,2024-01-26,2,New Zealand,Australia,33,4,0
+8,2024-01-26,2,New Zealand,Australia,34,3,0
+8,2024-01-26,2,New Zealand,Australia,35,8,0
+8,2024-01-26,2,New Zealand,Australia,36,2,0
+8,2024-01-26,2,New Zealand,Australia,37,1,0
+8,2024-01-26,2,New Zealand,Australia,38,5,0
+8,2024-01-26,2,New Zealand,Australia,39,4,0
+8,2024-01-26,2,New Zealand,Australia,40,5,0
+8,2024-01-26,2,New Zealand,Australia,41,7,1
+8,2024-01-26,2,New Zealand,Australia,42,9,0
+8,2024-01-26,2,New Zealand,Australia,43,8,0
+8,2024-01-26,2,New Zealand,Australia,44,5,1
+8,2024-01-26,2,New Zealand,Australia,45,10,1
+8,2024-01-26,2,New Zealand,Australia,46,9,0
+8,2024-01-26,2,New Zealand,Australia,47,3,1
+8,2024-01-26,2,New Zealand,Australia,48,9,0
+8,2024-01-26,2,New Zealand,Australia,49,4,1
+8,2024-01-26,2,New Zealand,Australia,50,13,0
+9,2024-01-29,1,Pakistan,England,1,4,0
+9,2024-01-29,1,Pakistan,England,2,2,0
+9,2024-01-29,1,Pakistan,England,3,2,0
+9,2024-01-29,1,Pakistan,England,4,1,0
+9,2024-01-29,1,Pakistan,England,5,6,0
+9,2024-01-29,1,Pakistan,England,6,9,0
+9,2024-01-29,1,Pakistan,England,7,5,0
+9,2024-01-29,1,Pakistan,England,8,3,0
+9,2024-01-29,1,Pakistan,England,9,5,0
+9,2024-01-29,1,Pakistan,England,10,4,1
+9,2024-01-29,1,Pakistan,England,11,3,0
+9,2024-01-29,1,Pakistan,England,12,6,0
+9,2024-01-29,1,Pakistan,England,13,2,0
+9,2024-01-29,1,Pakistan,England,14,7,0
+9,2024-01-29,1,Pakistan,England,15,4,0
+9,2024-01-29,1,Pakistan,England,16,2,0
+9,2024-01-29,1,Pakistan,England,17,2,1
+9,2024-01-29,1,Pakistan,England,18,6,0
+9,2024-01-29,1,Pakistan,England,19,5,0
+9,2024-01-29,1,Pakistan,England,20,1,0
+9,2024-01-29,1,Pakistan,England,21,3,0
+9,2024-01-29,1,Pakistan,England,22,4,0
+9,2024-01-29,1,Pakistan,England,23,4,0
+9,2024-01-29,1,Pakistan,England,24,2,0
+9,2024-01-29,1,Pakistan,England,25,2,0
+9,2024-01-29,1,Pakistan,England,26,2,0
+9,2024-01-29,1,Pakistan,England,27,7,0
+9,2024-01-29,1,Pakistan,England,28,8,0
+9,2024-01-29,1,Pakistan,England,29,9,0
+9,2024-01-29,1,Pakistan,England,30,6,0
+9,2024-01-29,1,Pakistan,England,31,10,0
+9,2024-01-29,1,Pakistan,England,32,2,0
+9,2024-01-29,1,Pakistan,England,33,6,0
+9,2024-01-29,1,Pakistan,England,34,7,0
+9,2024-01-29,1,Pakistan,England,35,3,0
+9,2024-01-29,1,Pakistan,England,36,1,0
+9,2024-01-29,1,Pakistan,England,37,7,0
+9,2024-01-29,1,Pakistan,England,38,5,0
+9,2024-01-29,1,Pakistan,England,39,5,0
+9,2024-01-29,1,Pakistan,England,40,5,0
+9,2024-01-29,1,Pakistan,England,41,5,0
+9,2024-01-29,1,Pakistan,England,42,10,0
+9,2024-01-29,1,Pakistan,England,43,8,0
+9,2024-01-29,1,Pakistan,England,44,3,0
+9,2024-01-29,1,Pakistan,England,45,11,0
+9,2024-01-29,1,Pakistan,England,46,9,0
+9,2024-01-29,1,Pakistan,England,47,12,0
+9,2024-01-29,1,Pakistan,England,48,5,0
+9,2024-01-29,1,Pakistan,England,49,10,0
+9,2024-01-29,1,Pakistan,England,50,7,0
+9,2024-01-29,2,England,Pakistan,1,5,0
+9,2024-01-29,2,England,Pakistan,2,5,0
+9,2024-01-29,2,England,Pakistan,3,5,0
+9,2024-01-29,2,England,Pakistan,4,7,0
+9,2024-01-29,2,England,Pakistan,5,4,0
+9,2024-01-29,2,England,Pakistan,6,6,1
+9,2024-01-29,2,England,Pakistan,7,3,0
+9,2024-01-29,2,England,Pakistan,8,0,0
+9,2024-01-29,2,England,Pakistan,9,2,0
+9,2024-01-29,2,England,Pakistan,10,8,0
+9,2024-01-29,2,England,Pakistan,11,5,0
+9,2024-01-29,2,England,Pakistan,12,6,0
+9,2024-01-29,2,England,Pakistan,13,4,0
+9,2024-01-29,2,England,Pakistan,14,11,0
+9,2024-01-29,2,England,Pakistan,15,2,0
+9,2024-01-29,2,England,Pakistan,16,3,0
+9,2024-01-29,2,England,Pakistan,17,5,0
+9,2024-01-29,2,England,Pakistan,18,8,0
+9,2024-01-29,2,England,Pakistan,19,3,0
+9,2024-01-29,2,England,Pakistan,20,4,0
+9,2024-01-29,2,England,Pakistan,21,6,0
+9,2024-01-29,2,England,Pakistan,22,9,0
+9,2024-01-29,2,England,Pakistan,23,4,0
+9,2024-01-29,2,England,Pakistan,24,5,0
+9,2024-01-29,2,England,Pakistan,25,9,1
+9,2024-01-29,2,England,Pakistan,26,12,0
+9,2024-01-29,2,England,Pakistan,27,3,0
+9,2024-01-29,2,England,Pakistan,28,8,0
+9,2024-01-29,2,England,Pakistan,29,4,0
+9,2024-01-29,2,England,Pakistan,30,5,0
+9,2024-01-29,2,England,Pakistan,31,6,0
+9,2024-01-29,2,England,Pakistan,32,5,0
+9,2024-01-29,2,England,Pakistan,33,3,1
+9,2024-01-29,2,England,Pakistan,34,5,0
+9,2024-01-29,2,England,Pakistan,35,4,0
+9,2024-01-29,2,England,Pakistan,36,6,0
+9,2024-01-29,2,England,Pakistan,37,7,0
+9,2024-01-29,2,England,Pakistan,38,7,0
+9,2024-01-29,2,England,Pakistan,39,1,1
+9,2024-01-29,2,England,Pakistan,40,3,0
+9,2024-01-29,2,England,Pakistan,41,7,0
+9,2024-01-29,2,England,Pakistan,42,6,0
+9,2024-01-29,2,England,Pakistan,43,11,0
+9,2024-01-29,2,England,Pakistan,44,9,0
+9,2024-01-29,2,England,Pakistan,45,7,0
+9,2024-01-29,2,England,Pakistan,46,8,0
+9,2024-01-29,2,England,Pakistan,47,12,0
+10,2024-02-01,1,South Africa,Pakistan,1,5,0
+10,2024-02-01,1,South Africa,Pakistan,2,4,0
+10,2024-02-01,1,South Africa,Pakistan,3,5,0
+10,2024-02-01,1,South Africa,Pakistan,4,6,0
+10,2024-02-01,1,South Africa,Pakistan,5,4,0
+10,2024-02-01,1,South Africa,Pakistan,6,4,0
+10,2024-02-01,1,South Africa,Pakistan,7,2,1
+10,2024-02-01,1,South Africa,Pakistan,8,3,0
+10,2024-02-01,1,South Africa,Pakistan,9,5,0
+10,2024-02-01,1,South Africa,Pakistan,10,8,0
+10,2024-02-01,1,South Africa,Pakistan,11,7,0
+10,2024-02-01,1,South Africa,Pakistan,12,2,0
+10,2024-02-01,1,South Africa,Pakistan,13,3,0
+10,2024-02-01,1,South Africa,Pakistan,14,6,0
+10,2024-02-01,1,South Africa,Pakistan,15,7,0
+10,2024-02-01,1,South Africa,Pakistan,16,4,0
+10,2024-02-01,1,South Africa,Pakistan,17,7,0
+10,2024-02-01,1,South Africa,Pakistan,18,7,0
+10,2024-02-01,1,South Africa,Pakistan,19,6,0
+10,2024-02-01,1,South Africa,Pakistan,20,7,0
+10,2024-02-01,1,South Africa,Pakistan,21,6,1
+10,2024-02-01,1,South Africa,Pakistan,22,3,0
+10,2024-02-01,1,South Africa,Pakistan,23,5,0
+10,2024-02-01,1,South Africa,Pakistan,24,3,0
+10,2024-02-01,1,South Africa,Pakistan,25,9,0
+10,2024-02-01,1,South Africa,Pakistan,26,4,0
+10,2024-02-01,1,South Africa,Pakistan,27,6,0
+10,2024-02-01,1,South Africa,Pakistan,28,3,0
+10,2024-02-01,1,South Africa,Pakistan,29,6,0
+10,2024-02-01,1,South Africa,Pakistan,30,5,0
+10,2024-02-01,1,South Africa,Pakistan,31,6,0
+10,2024-02-01,1,South Africa,Pakistan,32,8,0
+10,2024-02-01,1,South Africa,Pakistan,33,4,0
+10,2024-02-01,1,South Africa,Pakistan,34,6,0
+10,2024-02-01,1,South Africa,Pakistan,35,6,0
+10,2024-02-01,1,South Africa,Pakistan,36,5,1
+10,2024-02-01,1,South Africa,Pakistan,37,4,0
+10,2024-02-01,1,South Africa,Pakistan,38,5,0
+10,2024-02-01,1,South Africa,Pakistan,39,9,0
+10,2024-02-01,1,South Africa,Pakistan,40,3,0
+10,2024-02-01,1,South Africa,Pakistan,41,9,2
+10,2024-02-01,1,South Africa,Pakistan,42,9,2
+10,2024-02-01,1,South Africa,Pakistan,43,7,1
+10,2024-02-01,1,South Africa,Pakistan,44,7,0
+10,2024-02-01,1,South Africa,Pakistan,45,2,1
+10,2024-02-01,1,South Africa,Pakistan,46,6,0
+10,2024-02-01,1,South Africa,Pakistan,47,12,0
+10,2024-02-01,1,South Africa,Pakistan,48,11,0
+10,2024-02-01,1,South Africa,Pakistan,49,6,0
+10,2024-02-01,1,South Africa,Pakistan,50,9,1
+10,2024-02-01,2,Pakistan,South Africa,1,5,0
+10,2024-02-01,2,Pakistan,South Africa,2,3,0
+10,2024-02-01,2,Pakistan,South Africa,3,6,0
+10,2024-02-01,2,Pakistan,South Africa,4,7,0
+10,2024-02-01,2,Pakistan,South Africa,5,8,0
+10,2024-02-01,2,Pakistan,South Africa,6,9,0
+10,2024-02-01,2,Pakistan,South Africa,7,5,0
+10,2024-02-01,2,Pakistan,South Africa,8,2,0
+10,2024-02-01,2,Pakistan,South Africa,9,8,0
+10,2024-02-01,2,Pakistan,South Africa,10,7,0
+10,2024-02-01,2,Pakistan,South Africa,11,2,0
+10,2024-02-01,2,Pakistan,South Africa,12,3,0
+10,2024-02-01,2,Pakistan,South Africa,13,7,0
+10,2024-02-01,2,Pakistan,South Africa,14,1,1
+10,2024-02-01,2,Pakistan,South Africa,15,5,0
+10,2024-02-01,2,Pakistan,South Africa,16,0,0
+10,2024-02-01,2,Pakistan,South Africa,17,8,0
+10,2024-02-01,2,Pakistan,South Africa,18,4,0
+10,2024-02-01,2,Pakistan,South Africa,19,8,0
+10,2024-02-01,2,Pakistan,South Africa,20,4,0
+10,2024-02-01,2,Pakistan,South Africa,21,4,0
+10,2024-02-01,2,Pakistan,South Africa,22,6,0
+10,2024-02-01,2,Pakistan,South Africa,23,2,0
+10,2024-02-01,2,Pakistan,South Africa,24,8,1
+10,2024-02-01,2,Pakistan,South Africa,25,7,0
+10,2024-02-01,2,Pakistan,South Africa,26,9,0
+10,2024-02-01,2,Pakistan,South Africa,27,3,1
+10,2024-02-01,2,Pakistan,South Africa,28,7,0
+10,2024-02-01,2,Pakistan,South Africa,29,5,0
+10,2024-02-01,2,Pakistan,South Africa,30,3,0
+10,2024-02-01,2,Pakistan,South Africa,31,3,0
+10,2024-02-01,2,Pakistan,South Africa,32,5,0
+10,2024-02-01,2,Pakistan,South Africa,33,3,0
+10,2024-02-01,2,Pakistan,South Africa,34,6,1
+10,2024-02-01,2,Pakistan,South Africa,35,6,0
+10,2024-02-01,2,Pakistan,South Africa,36,4,0
+10,2024-02-01,2,Pakistan,South Africa,37,1,0
+10,2024-02-01,2,Pakistan,South Africa,38,5,0
+10,2024-02-01,2,Pakistan,South Africa,39,7,0
+10,2024-02-01,2,Pakistan,South Africa,40,4,0
+10,2024-02-01,2,Pakistan,South Africa,41,7,0
+10,2024-02-01,2,Pakistan,South Africa,42,4,1
+10,2024-02-01,2,Pakistan,South Africa,43,6,0
+10,2024-02-01,2,Pakistan,South Africa,44,9,1
+10,2024-02-01,2,Pakistan,South Africa,45,13,2
+10,2024-02-01,2,Pakistan,South Africa,46,8,0
+10,2024-02-01,2,Pakistan,South Africa,47,5,1
+10,2024-02-01,2,Pakistan,South Africa,48,6,1
+11,2024-02-04,1,South Africa,New Zealand,1,3,0
+11,2024-02-04,1,South Africa,New Zealand,2,3,0
+11,2024-02-04,1,South Africa,New Zealand,3,11,0
+11,2024-02-04,1,South Africa,New Zealand,4,5,0
+11,2024-02-04,1,South Africa,New Zealand,5,8,0
+11,2024-02-04,1,South Africa,New Zealand,6,9,0
+11,2024-02-04,1,South Africa,New Zealand,7,3,0
+11,2024-02-04,1,South Africa,New Zealand,8,4,0
+11,2024-02-04,1,South Africa,New Zealand,9,6,0
+11,2024-02-04,1,South Africa,New Zealand,10,8,0
+11,2024-02-04,1,South Africa,New Zealand,11,2,0
+11,2024-02-04,1,South Africa,New Zealand,12,5,0
+11,2024-02-04,1,South Africa,New Zealand,13,8,0
+11,2024-02-04,1,South Africa,New Zealand,14,4,1
+11,2024-02-04,1,South Africa,New Zealand,15,5,0
+11,2024-02-04,1,South Africa,New Zealand,16,5,0
+11,2024-02-04,1,South Africa,New Zealand,17,3,0
+11,2024-02-04,1,South Africa,New Zealand,18,5,0
+11,2024-02-04,1,South Africa,New Zealand,19,7,0
+11,2024-02-04,1,South Africa,New Zealand,20,3,0
+11,2024-02-04,1,South Africa,New Zealand,21,8,0
+11,2024-02-04,1,South Africa,New Zealand,22,8,0
+11,2024-02-04,1,South Africa,New Zealand,23,3,0
+11,2024-02-04,1,South Africa,New Zealand,24,6,0
+11,2024-02-04,1,South Africa,New Zealand,25,5,0
+11,2024-02-04,1,South Africa,New Zealand,26,1,0
+11,2024-02-04,1,South Africa,New Zealand,27,4,1
+11,2024-02-04,1,South Africa,New Zealand,28,2,0
+11,2024-02-04,1,South Africa,New Zealand,29,2,0
+11,2024-02-04,1,South Africa,New Zealand,30,4,0
+11,2024-02-04,1,South Africa,New Zealand,31,3,0
+11,2024-02-04,1,South Africa,New Zealand,32,2,0
+11,2024-02-04,1,South Africa,New Zealand,33,7,0
+11,2024-02-04,1,South Africa,New Zealand,34,9,0
+11,2024-02-04,1,South Africa,New Zealand,35,6,0
+11,2024-02-04,1,South Africa,New Zealand,36,3,0
+11,2024-02-04,1,South Africa,New Zealand,37,7,0
+11,2024-02-04,1,South Africa,New Zealand,38,1,0
+11,2024-02-04,1,South Africa,New Zealand,39,5,0
+11,2024-02-04,1,South Africa,New Zealand,40,5,0
+11,2024-02-04,1,South Africa,New Zealand,41,9,3
+11,2024-02-04,1,South Africa,New Zealand,42,8,0
+11,2024-02-04,1,South Africa,New Zealand,43,12,1
+11,2024-02-04,1,South Africa,New Zealand,44,3,0
+11,2024-02-04,1,South Africa,New Zealand,45,5,0
+11,2024-02-04,1,South Africa,New Zealand,46,4,1
+11,2024-02-04,1,South Africa,New Zealand,47,2,0
+11,2024-02-04,1,South Africa,New Zealand,48,10,2
+11,2024-02-04,1,South Africa,New Zealand,49,9,0
+11,2024-02-04,1,South Africa,New Zealand,50,6,0
+11,2024-02-04,2,New Zealand,South Africa,1,5,0
+11,2024-02-04,2,New Zealand,South Africa,2,4,0
+11,2024-02-04,2,New Zealand,South Africa,3,3,0
+11,2024-02-04,2,New Zealand,South Africa,4,6,0
+11,2024-02-04,2,New Zealand,South Africa,5,2,0
+11,2024-02-04,2,New Zealand,South Africa,6,2,0
+11,2024-02-04,2,New Zealand,South Africa,7,6,0
+11,2024-02-04,2,New Zealand,South Africa,8,7,0
+11,2024-02-04,2,New Zealand,South Africa,9,4,0
+11,2024-02-04,2,New Zealand,South Africa,10,4,0
+11,2024-02-04,2,New Zealand,South Africa,11,4,0
+11,2024-02-04,2,New Zealand,South Africa,12,7,0
+11,2024-02-04,2,New Zealand,South Africa,13,7,0
+11,2024-02-04,2,New Zealand,South Africa,14,5,1
+11,2024-02-04,2,New Zealand,South Africa,15,5,1
+11,2024-02-04,2,New Zealand,South Africa,16,2,1
+11,2024-02-04,2,New Zealand,South Africa,17,5,0
+11,2024-02-04,2,New Zealand,South Africa,18,6,0
+11,2024-02-04,2,New Zealand,South Africa,19,2,0
+11,2024-02-04,2,New Zealand,South Africa,20,8,0
+11,2024-02-04,2,New Zealand,South Africa,21,3,0
+11,2024-02-04,2,New Zealand,South Africa,22,7,0
+11,2024-02-04,2,New Zealand,South Africa,23,6,0
+11,2024-02-04,2,New Zealand,South Africa,24,7,0
+11,2024-02-04,2,New Zealand,South Africa,25,4,0
+11,2024-02-04,2,New Zealand,South Africa,26,3,1
+11,2024-02-04,2,New Zealand,South Africa,27,7,0
+11,2024-02-04,2,New Zealand,South Africa,28,6,0
+11,2024-02-04,2,New Zealand,South Africa,29,6,0
+11,2024-02-04,2,New Zealand,South Africa,30,6,0
+11,2024-02-04,2,New Zealand,South Africa,31,3,0
+11,2024-02-04,2,New Zealand,South Africa,32,3,0
+11,2024-02-04,2,New Zealand,South Africa,33,1,0
+11,2024-02-04,2,New Zealand,South Africa,34,6,0
+11,2024-02-04,2,New Zealand,South Africa,35,4,0
+11,2024-02-04,2,New Zealand,South Africa,36,4,0
+11,2024-02-04,2,New Zealand,South Africa,37,3,1
+11,2024-02-04,2,New Zealand,South Africa,38,5,0
+11,2024-02-04,2,New Zealand,South Africa,39,4,0
+11,2024-02-04,2,New Zealand,South Africa,40,5,0
+11,2024-02-04,2,New Zealand,South Africa,41,4,0
+11,2024-02-04,2,New Zealand,South Africa,42,8,0
+11,2024-02-04,2,New Zealand,South Africa,43,10,1
+11,2024-02-04,2,New Zealand,South Africa,44,6,0
+11,2024-02-04,2,New Zealand,South Africa,45,10,0
+11,2024-02-04,2,New Zealand,South Africa,46,5,0
+11,2024-02-04,2,New Zealand,South Africa,47,4,1
+11,2024-02-04,2,New Zealand,South Africa,48,6,0
+11,2024-02-04,2,New Zealand,South Africa,49,3,1
+11,2024-02-04,2,New Zealand,South Africa,50,5,0
+12,2024-02-07,1,England,New Zealand,1,7,0
+12,2024-02-07,1,England,New Zealand,2,4,0
+12,2024-02-07,1,England,New Zealand,3,4,0
+12,2024-02-07,1,England,New Zealand,4,8,0
+12,2024-02-07,1,England,New Zealand,5,7,0
+12,2024-02-07,1,England,New Zealand,6,4,0
+12,2024-02-07,1,England,New Zealand,7,3,0
+12,2024-02-07,1,England,New Zealand,8,6,0
+12,2024-02-07,1,England,New Zealand,9,6,1
+12,2024-02-07,1,England,New Zealand,10,5,0
+12,2024-02-07,1,England,New Zealand,11,5,0
+12,2024-02-07,1,England,New Zealand,12,5,1
+12,2024-02-07,1,England,New Zealand,13,2,0
+12,2024-02-07,1,England,New Zealand,14,7,0
+12,2024-02-07,1,England,New Zealand,15,3,1
+12,2024-02-07,1,England,New Zealand,16,9,0
+12,2024-02-07,1,England,New Zealand,17,4,0
+12,2024-02-07,1,England,New Zealand,18,1,0
+12,2024-02-07,1,England,New Zealand,19,10,1
+12,2024-02-07,1,England,New Zealand,20,8,0
+12,2024-02-07,1,England,New Zealand,21,2,0
+12,2024-02-07,1,England,New Zealand,22,4,0
+12,2024-02-07,1,England,New Zealand,23,1,0
+12,2024-02-07,1,England,New Zealand,24,0,0
+12,2024-02-07,1,England,New Zealand,25,8,0
+12,2024-02-07,1,England,New Zealand,26,5,0
+12,2024-02-07,1,England,New Zealand,27,7,0
+12,2024-02-07,1,England,New Zealand,28,8,0
+12,2024-02-07,1,England,New Zealand,29,5,1
+12,2024-02-07,1,England,New Zealand,30,5,0
+12,2024-02-07,1,England,New Zealand,31,6,0
+12,2024-02-07,1,England,New Zealand,32,4,0
+12,2024-02-07,1,England,New Zealand,33,3,0
+12,2024-02-07,1,England,New Zealand,34,6,0
+12,2024-02-07,1,England,New Zealand,35,5,0
+12,2024-02-07,1,England,New Zealand,36,4,2
+12,2024-02-07,1,England,New Zealand,37,7,0
+12,2024-02-07,1,England,New Zealand,38,3,1
+12,2024-02-07,1,England,New Zealand,39,9,0
+12,2024-02-07,1,England,New Zealand,40,4,0
+12,2024-02-07,1,England,New Zealand,41,5,0
+12,2024-02-07,1,England,New Zealand,42,8,1
+12,2024-02-07,1,England,New Zealand,43,7,1
+12,2024-02-07,2,New Zealand,England,1,8,0
+12,2024-02-07,2,New Zealand,England,2,6,0
+12,2024-02-07,2,New Zealand,England,3,5,0
+12,2024-02-07,2,New Zealand,England,4,4,0
+12,2024-02-07,2,New Zealand,England,5,6,0
+12,2024-02-07,2,New Zealand,England,6,4,1
+12,2024-02-07,2,New Zealand,England,7,6,0
+12,2024-02-07,2,New Zealand,England,8,3,0
+12,2024-02-07,2,New Zealand,England,9,6,0
+12,2024-02-07,2,New Zealand,England,10,10,0
+12,2024-02-07,2,New Zealand,England,11,6,0
+12,2024-02-07,2,New Zealand,England,12,3,1
+12,2024-02-07,2,New Zealand,England,13,6,0
+12,2024-02-07,2,New Zealand,England,14,3,1
+12,2024-02-07,2,New Zealand,England,15,6,0
+12,2024-02-07,2,New Zealand,England,16,4,0
+12,2024-02-07,2,New Zealand,England,17,4,0
+12,2024-02-07,2,New Zealand,England,18,4,0
+12,2024-02-07,2,New Zealand,England,19,2,0
+12,2024-02-07,2,New Zealand,England,20,10,0
+12,2024-02-07,2,New Zealand,England,21,9,0
+12,2024-02-07,2,New Zealand,England,22,6,0
+12,2024-02-07,2,New Zealand,England,23,5,0
+12,2024-02-07,2,New Zealand,England,24,8,0
+12,2024-02-07,2,New Zealand,England,25,9,0
+12,2024-02-07,2,New Zealand,England,26,6,0
+12,2024-02-07,2,New Zealand,England,27,5,0
+12,2024-02-07,2,New Zealand,England,28,1,1
+12,2024-02-07,2,New Zealand,England,29,5,0
+12,2024-02-07,2,New Zealand,England,30,3,0
+12,2024-02-07,2,New Zealand,England,31,4,0
+12,2024-02-07,2,New Zealand,England,32,6,0
+12,2024-02-07,2,New Zealand,England,33,5,0
+12,2024-02-07,2,New Zealand,England,34,7,0
+12,2024-02-07,2,New Zealand,England,35,3,0
+12,2024-02-07,2,New Zealand,England,36,6,0
+12,2024-02-07,2,New Zealand,England,37,10,0
+12,2024-02-07,2,New Zealand,England,38,4,0
+12,2024-02-07,2,New Zealand,England,39,4,1
+12,2024-02-07,2,New Zealand,England,40,4,0
+12,2024-02-07,2,New Zealand,England,41,5,0
+12,2024-02-07,2,New Zealand,England,42,3,0
+12,2024-02-07,2,New Zealand,England,43,7,0
+13,2024-02-10,1,Australia,India,1,3,0
+13,2024-02-10,1,Australia,India,2,4,0
+13,2024-02-10,1,Australia,India,3,6,0
+13,2024-02-10,1,Australia,India,4,8,0
+13,2024-02-10,1,Australia,India,5,4,0
+13,2024-02-10,1,Australia,India,6,8,0
+13,2024-02-10,1,Australia,India,7,7,0
+13,2024-02-10,1,Australia,India,8,4,0
+13,2024-02-10,1,Australia,India,9,4,1
+13,2024-02-10,1,Australia,India,10,5,0
+13,2024-02-10,1,Australia,India,11,10,0
+13,2024-02-10,1,Australia,India,12,3,0
+13,2024-02-10,1,Australia,India,13,4,0
+13,2024-02-10,1,Australia,India,14,4,0
+13,2024-02-10,1,Australia,India,15,6,0
+13,2024-02-10,1,Australia,India,16,3,0
+13,2024-02-10,1,Australia,India,17,3,0
+13,2024-02-10,1,Australia,India,18,5,0
+13,2024-02-10,1,Australia,India,19,4,0
+13,2024-02-10,1,Australia,India,20,1,0
+13,2024-02-10,1,Australia,India,21,9,0
+13,2024-02-10,1,Australia,India,22,7,0
+13,2024-02-10,1,Australia,India,23,5,0
+13,2024-02-10,1,Australia,India,24,10,0
+13,2024-02-10,1,Australia,India,25,4,0
+13,2024-02-10,1,Australia,India,26,8,0
+13,2024-02-10,1,Australia,India,27,0,0
+13,2024-02-10,1,Australia,India,28,6,0
+13,2024-02-10,1,Australia,India,29,2,0
+13,2024-02-10,1,Australia,India,30,1,0
+13,2024-02-10,1,Australia,India,31,1,0
+13,2024-02-10,1,Australia,India,32,5,0
+13,2024-02-10,1,Australia,India,33,3,0
+13,2024-02-10,1,Australia,India,34,6,1
+13,2024-02-10,1,Australia,India,35,5,0
+13,2024-02-10,1,Australia,India,36,6,0
+13,2024-02-10,1,Australia,India,37,4,0
+13,2024-02-10,1,Australia,India,38,5,0
+13,2024-02-10,1,Australia,India,39,1,1
+13,2024-02-10,1,Australia,India,40,6,1
+13,2024-02-10,1,Australia,India,41,12,0
+13,2024-02-10,1,Australia,India,42,4,1
+13,2024-02-10,1,Australia,India,43,5,0
+13,2024-02-10,1,Australia,India,44,5,0
+13,2024-02-10,1,Australia,India,45,7,1
+13,2024-02-10,1,Australia,India,46,8,1
+13,2024-02-10,1,Australia,India,47,6,0
+13,2024-02-10,1,Australia,India,48,9,1
+13,2024-02-10,1,Australia,India,49,8,0
+13,2024-02-10,1,Australia,India,50,3,0
+13,2024-02-10,2,India,Australia,1,8,0
+13,2024-02-10,2,India,Australia,2,5,0
+13,2024-02-10,2,India,Australia,3,4,0
+13,2024-02-10,2,India,Australia,4,3,0
+13,2024-02-10,2,India,Australia,5,7,1
+13,2024-02-10,2,India,Australia,6,4,0
+13,2024-02-10,2,India,Australia,7,5,0
+13,2024-02-10,2,India,Australia,8,6,0
+13,2024-02-10,2,India,Australia,9,4,0
+13,2024-02-10,2,India,Australia,10,5,1
+13,2024-02-10,2,India,Australia,11,8,0
+13,2024-02-10,2,India,Australia,12,5,0
+13,2024-02-10,2,India,Australia,13,4,1
+13,2024-02-10,2,India,Australia,14,8,0
+13,2024-02-10,2,India,Australia,15,4,0
+13,2024-02-10,2,India,Australia,16,7,1
+13,2024-02-10,2,India,Australia,17,7,0
+13,2024-02-10,2,India,Australia,18,4,0
+13,2024-02-10,2,India,Australia,19,3,0
+13,2024-02-10,2,India,Australia,20,2,0
+13,2024-02-10,2,India,Australia,21,6,0
+13,2024-02-10,2,India,Australia,22,4,0
+13,2024-02-10,2,India,Australia,23,4,0
+13,2024-02-10,2,India,Australia,24,6,0
+13,2024-02-10,2,India,Australia,25,5,0
+13,2024-02-10,2,India,Australia,26,2,1
+13,2024-02-10,2,India,Australia,27,7,0
+13,2024-02-10,2,India,Australia,28,4,1
+13,2024-02-10,2,India,Australia,29,3,0
+13,2024-02-10,2,India,Australia,30,2,0
+13,2024-02-10,2,India,Australia,31,4,0
+13,2024-02-10,2,India,Australia,32,3,0
+13,2024-02-10,2,India,Australia,33,6,1
+13,2024-02-10,2,India,Australia,34,5,0
+13,2024-02-10,2,India,Australia,35,4,0
+13,2024-02-10,2,India,Australia,36,1,0
+13,2024-02-10,2,India,Australia,37,8,0
+13,2024-02-10,2,India,Australia,38,1,0
+13,2024-02-10,2,India,Australia,39,6,1
+13,2024-02-10,2,India,Australia,40,7,0
+13,2024-02-10,2,India,Australia,41,13,0
+13,2024-02-10,2,India,Australia,42,6,0
+13,2024-02-10,2,India,Australia,43,4,0
+13,2024-02-10,2,India,Australia,44,11,0
+13,2024-02-10,2,India,Australia,45,9,0
+13,2024-02-10,2,India,Australia,46,7,1
+13,2024-02-10,2,India,Australia,47,10,0
+13,2024-02-10,2,India,Australia,48,10,0
+14,2024-02-13,1,Pakistan,Australia,1,3,0
+14,2024-02-13,1,Pakistan,Australia,2,7,0
+14,2024-02-13,1,Pakistan,Australia,3,3,0
+14,2024-02-13,1,Pakistan,Australia,4,5,0
+14,2024-02-13,1,Pakistan,Australia,5,4,0
+14,2024-02-13,1,Pakistan,Australia,6,6,0
+14,2024-02-13,1,Pakistan,Australia,7,2,0
+14,2024-02-13,1,Pakistan,Australia,8,8,0
+14,2024-02-13,1,Pakistan,Australia,9,4,0
+14,2024-02-13,1,Pakistan,Australia,10,2,0
+14,2024-02-13,1,Pakistan,Australia,11,5,0
+14,2024-02-13,1,Pakistan,Australia,12,5,0
+14,2024-02-13,1,Pakistan,Australia,13,5,0
+14,2024-02-13,1,Pakistan,Australia,14,4,0
+14,2024-02-13,1,Pakistan,Australia,15,6,0
+14,2024-02-13,1,Pakistan,Australia,16,9,0
+14,2024-02-13,1,Pakistan,Australia,17,6,0
+14,2024-02-13,1,Pakistan,Australia,18,5,0
+14,2024-02-13,1,Pakistan,Australia,19,6,0
+14,2024-02-13,1,Pakistan,Australia,20,4,1
+14,2024-02-13,1,Pakistan,Australia,21,3,0
+14,2024-02-13,1,Pakistan,Australia,22,1,0
+14,2024-02-13,1,Pakistan,Australia,23,2,0
+14,2024-02-13,1,Pakistan,Australia,24,7,0
+14,2024-02-13,1,Pakistan,Australia,25,6,0
+14,2024-02-13,1,Pakistan,Australia,26,3,0
+14,2024-02-13,1,Pakistan,Australia,27,6,0
+14,2024-02-13,1,Pakistan,Australia,28,7,1
+14,2024-02-13,1,Pakistan,Australia,29,4,0
+14,2024-02-13,1,Pakistan,Australia,30,2,0
+14,2024-02-13,1,Pakistan,Australia,31,5,1
+14,2024-02-13,1,Pakistan,Australia,32,5,1
+14,2024-02-13,1,Pakistan,Australia,33,3,1
+14,2024-02-13,1,Pakistan,Australia,34,5,0
+14,2024-02-13,1,Pakistan,Australia,35,2,0
+14,2024-02-13,1,Pakistan,Australia,36,2,0
+14,2024-02-13,1,Pakistan,Australia,37,8,0
+14,2024-02-13,1,Pakistan,Australia,38,8,0
+14,2024-02-13,1,Pakistan,Australia,39,6,1
+14,2024-02-13,1,Pakistan,Australia,40,3,0
+14,2024-02-13,1,Pakistan,Australia,41,3,0
+14,2024-02-13,1,Pakistan,Australia,42,8,0
+14,2024-02-13,1,Pakistan,Australia,43,8,1
+14,2024-02-13,1,Pakistan,Australia,44,8,0
+14,2024-02-13,1,Pakistan,Australia,45,8,0
+14,2024-02-13,1,Pakistan,Australia,46,6,0
+14,2024-02-13,1,Pakistan,Australia,47,5,0
+14,2024-02-13,1,Pakistan,Australia,48,7,0
+14,2024-02-13,1,Pakistan,Australia,49,5,0
+14,2024-02-13,1,Pakistan,Australia,50,4,2
+14,2024-02-13,2,Australia,Pakistan,1,5,0
+14,2024-02-13,2,Australia,Pakistan,2,5,0
+14,2024-02-13,2,Australia,Pakistan,3,3,1
+14,2024-02-13,2,Australia,Pakistan,4,7,0
+14,2024-02-13,2,Australia,Pakistan,5,5,0
+14,2024-02-13,2,Australia,Pakistan,6,6,0
+14,2024-02-13,2,Australia,Pakistan,7,5,1
+14,2024-02-13,2,Australia,Pakistan,8,9,0
+14,2024-02-13,2,Australia,Pakistan,9,1,0
+14,2024-02-13,2,Australia,Pakistan,10,3,0
+14,2024-02-13,2,Australia,Pakistan,11,3,1
+14,2024-02-13,2,Australia,Pakistan,12,7,0
+14,2024-02-13,2,Australia,Pakistan,13,4,0
+14,2024-02-13,2,Australia,Pakistan,14,6,0
+14,2024-02-13,2,Australia,Pakistan,15,5,0
+14,2024-02-13,2,Australia,Pakistan,16,3,0
+14,2024-02-13,2,Australia,Pakistan,17,7,0
+14,2024-02-13,2,Australia,Pakistan,18,3,0
+14,2024-02-13,2,Australia,Pakistan,19,6,0
+14,2024-02-13,2,Australia,Pakistan,20,5,0
+14,2024-02-13,2,Australia,Pakistan,21,3,0
+14,2024-02-13,2,Australia,Pakistan,22,5,0
+14,2024-02-13,2,Australia,Pakistan,23,4,0
+14,2024-02-13,2,Australia,Pakistan,24,6,0
+14,2024-02-13,2,Australia,Pakistan,25,3,0
+14,2024-02-13,2,Australia,Pakistan,26,3,0
+14,2024-02-13,2,Australia,Pakistan,27,9,0
+14,2024-02-13,2,Australia,Pakistan,28,2,0
+14,2024-02-13,2,Australia,Pakistan,29,8,0
+14,2024-02-13,2,Australia,Pakistan,30,5,1
+14,2024-02-13,2,Australia,Pakistan,31,6,0
+14,2024-02-13,2,Australia,Pakistan,32,6,0
+14,2024-02-13,2,Australia,Pakistan,33,6,1
+14,2024-02-13,2,Australia,Pakistan,34,7,0
+14,2024-02-13,2,Australia,Pakistan,35,4,0
+14,2024-02-13,2,Australia,Pakistan,36,6,0
+14,2024-02-13,2,Australia,Pakistan,37,2,0
+14,2024-02-13,2,Australia,Pakistan,38,3,0
+14,2024-02-13,2,Australia,Pakistan,39,1,0
+14,2024-02-13,2,Australia,Pakistan,40,4,0
+14,2024-02-13,2,Australia,Pakistan,41,5,0
+14,2024-02-13,2,Australia,Pakistan,42,10,0
+14,2024-02-13,2,Australia,Pakistan,43,6,2
+14,2024-02-13,2,Australia,Pakistan,44,14,1
+14,2024-02-13,2,Australia,Pakistan,45,0,0
+14,2024-02-13,2,Australia,Pakistan,46,9,1
+14,2024-02-13,2,Australia,Pakistan,47,7,1
+15,2024-02-16,1,New Zealand,South Africa,1,5,0
+15,2024-02-16,1,New Zealand,South Africa,2,5,1
+15,2024-02-16,1,New Zealand,South Africa,3,4,0
+15,2024-02-16,1,New Zealand,South Africa,4,6,0
+15,2024-02-16,1,New Zealand,South Africa,5,7,0
+15,2024-02-16,1,New Zealand,South Africa,6,3,0
+15,2024-02-16,1,New Zealand,South Africa,7,4,0
+15,2024-02-16,1,New Zealand,South Africa,8,4,1
+15,2024-02-16,1,New Zealand,South Africa,9,5,1
+15,2024-02-16,1,New Zealand,South Africa,10,4,0
+15,2024-02-16,1,New Zealand,South Africa,11,4,0
+15,2024-02-16,1,New Zealand,South Africa,12,3,0
+15,2024-02-16,1,New Zealand,South Africa,13,9,0
+15,2024-02-16,1,New Zealand,South Africa,14,7,0
+15,2024-02-16,1,New Zealand,South Africa,15,2,0
+15,2024-02-16,1,New Zealand,South Africa,16,3,0
+15,2024-02-16,1,New Zealand,South Africa,17,1,0
+15,2024-02-16,1,New Zealand,South Africa,18,5,0
+15,2024-02-16,1,New Zealand,South Africa,19,7,0
+15,2024-02-16,1,New Zealand,South Africa,20,2,0
+15,2024-02-16,1,New Zealand,South Africa,21,4,0
+15,2024-02-16,1,New Zealand,South Africa,22,7,0
+15,2024-02-16,1,New Zealand,South Africa,23,6,0
+15,2024-02-16,1,New Zealand,South Africa,24,2,0
+15,2024-02-16,1,New Zealand,South Africa,25,2,0
+15,2024-02-16,1,New Zealand,South Africa,26,9,0
+15,2024-02-16,1,New Zealand,South Africa,27,7,0
+15,2024-02-16,1,New Zealand,South Africa,28,6,1
+15,2024-02-16,1,New Zealand,South Africa,29,2,0
+15,2024-02-16,1,New Zealand,South Africa,30,8,0
+15,2024-02-16,1,New Zealand,South Africa,31,5,0
+15,2024-02-16,1,New Zealand,South Africa,32,5,0
+15,2024-02-16,1,New Zealand,South Africa,33,7,0
+15,2024-02-16,1,New Zealand,South Africa,34,7,0
+15,2024-02-16,1,New Zealand,South Africa,35,5,0
+15,2024-02-16,1,New Zealand,South Africa,36,9,0
+15,2024-02-16,1,New Zealand,South Africa,37,6,1
+15,2024-02-16,1,New Zealand,South Africa,38,2,0
+15,2024-02-16,1,New Zealand,South Africa,39,4,0
+15,2024-02-16,1,New Zealand,South Africa,40,7,0
+15,2024-02-16,1,New Zealand,South Africa,41,9,1
+15,2024-02-16,1,New Zealand,South Africa,42,5,0
+15,2024-02-16,1,New Zealand,South Africa,43,8,1
+15,2024-02-16,1,New Zealand,South Africa,44,5,1
+15,2024-02-16,1,New Zealand,South Africa,45,5,1
+15,2024-02-16,1,New Zealand,South Africa,46,9,1
+15,2024-02-16,2,South Africa,New Zealand,1,2,0
+15,2024-02-16,2,South Africa,New Zealand,2,5,0
+15,2024-02-16,2,South Africa,New Zealand,3,6,0
+15,2024-02-16,2,South Africa,New Zealand,4,2,0
+15,2024-02-16,2,South Africa,New Zealand,5,6,0
+15,2024-02-16,2,South Africa,New Zealand,6,6,0
+15,2024-02-16,2,South Africa,New Zealand,7,7,0
+15,2024-02-16,2,South Africa,New Zealand,8,6,0
+15,2024-02-16,2,South Africa,New Zealand,9,2,0
+15,2024-02-16,2,South Africa,New Zealand,10,5,1
+15,2024-02-16,2,South Africa,New Zealand,11,3,1
+15,2024-02-16,2,South Africa,New Zealand,12,2,0
+15,2024-02-16,2,South Africa,New Zealand,13,5,0
+15,2024-02-16,2,South Africa,New Zealand,14,3,0
+15,2024-02-16,2,South Africa,New Zealand,15,2,0
+15,2024-02-16,2,South Africa,New Zealand,16,2,0
+15,2024-02-16,2,South Africa,New Zealand,17,9,0
+15,2024-02-16,2,South Africa,New Zealand,18,7,1
+15,2024-02-16,2,South Africa,New Zealand,19,9,0
+15,2024-02-16,2,South Africa,New Zealand,20,5,0
+15,2024-02-16,2,South Africa,New Zealand,21,5,0
+15,2024-02-16,2,South Africa,New Zealand,22,4,0
+15,2024-02-16,2,South Africa,New Zealand,23,11,0
+15,2024-02-16,2,South Africa,New Zealand,24,3,0
+15,2024-02-16,2,South Africa,New Zealand,25,1,0
+15,2024-02-16,2,South Africa,New Zealand,26,10,0
+15,2024-02-16,2,South Africa,New Zealand,27,5,0
+15,2024-02-16,2,South Africa,New Zealand,28,6,0
+15,2024-02-16,2,South Africa,New Zealand,29,3,0
+15,2024-02-16,2,South Africa,New Zealand,30,4,0
+15,2024-02-16,2,South Africa,New Zealand,31,5,0
+15,2024-02-16,2,South Africa,New Zealand,32,4,0
+15,2024-02-16,2,South Africa,New Zealand,33,6,0
+15,2024-02-16,2,South Africa,New Zealand,34,6,0
+15,2024-02-16,2,South Africa,New Zealand,35,4,0
+15,2024-02-16,2,South Africa,New Zealand,36,5,1
+15,2024-02-16,2,South Africa,New Zealand,37,6,0
+15,2024-02-16,2,South Africa,New Zealand,38,6,0
+15,2024-02-16,2,South Africa,New Zealand,39,3,0
+15,2024-02-16,2,South Africa,New Zealand,40,1,0
+15,2024-02-16,2,South Africa,New Zealand,41,8,0
+15,2024-02-16,2,South Africa,New Zealand,42,13,0
+15,2024-02-16,2,South Africa,New Zealand,43,5,2
+15,2024-02-16,2,South Africa,New Zealand,44,7,1
+15,2024-02-16,2,South Africa,New Zealand,45,9,0
+15,2024-02-16,2,South Africa,New Zealand,46,3,0
+15,2024-02-16,2,South Africa,New Zealand,47,4,0
+15,2024-02-16,2,South Africa,New Zealand,48,9,0
+16,2024-02-19,1,England,Australia,1,3,0
+16,2024-02-19,1,England,Australia,2,3,0
+16,2024-02-19,1,England,Australia,3,1,0
+16,2024-02-19,1,England,Australia,4,6,0
+16,2024-02-19,1,England,Australia,5,10,0
+16,2024-02-19,1,England,Australia,6,5,0
+16,2024-02-19,1,England,Australia,7,6,0
+16,2024-02-19,1,England,Australia,8,10,1
+16,2024-02-19,1,England,Australia,9,2,0
+16,2024-02-19,1,England,Australia,10,6,0
+16,2024-02-19,1,England,Australia,11,8,0
+16,2024-02-19,1,England,Australia,12,6,0
+16,2024-02-19,1,England,Australia,13,7,0
+16,2024-02-19,1,England,Australia,14,4,0
+16,2024-02-19,1,England,Australia,15,4,0
+16,2024-02-19,1,England,Australia,16,5,0
+16,2024-02-19,1,England,Australia,17,9,0
+16,2024-02-19,1,England,Australia,18,5,0
+16,2024-02-19,1,England,Australia,19,3,0
+16,2024-02-19,1,England,Australia,20,5,0
+16,2024-02-19,1,England,Australia,21,7,0
+16,2024-02-19,1,England,Australia,22,3,0
+16,2024-02-19,1,England,Australia,23,7,0
+16,2024-02-19,1,England,Australia,24,2,0
+16,2024-02-19,1,England,Australia,25,2,0
+16,2024-02-19,1,England,Australia,26,6,0
+16,2024-02-19,1,England,Australia,27,6,0
+16,2024-02-19,1,England,Australia,28,2,0
+16,2024-02-19,1,England,Australia,29,6,0
+16,2024-02-19,1,England,Australia,30,5,0
+16,2024-02-19,1,England,Australia,31,10,0
+16,2024-02-19,1,England,Australia,32,6,0
+16,2024-02-19,1,England,Australia,33,5,0
+16,2024-02-19,1,England,Australia,34,3,2
+16,2024-02-19,1,England,Australia,35,2,0
+16,2024-02-19,1,England,Australia,36,7,0
+16,2024-02-19,1,England,Australia,37,2,0
+16,2024-02-19,1,England,Australia,38,5,0
+16,2024-02-19,1,England,Australia,39,2,0
+16,2024-02-19,1,England,Australia,40,5,0
+16,2024-02-19,1,England,Australia,41,9,0
+16,2024-02-19,1,England,Australia,42,14,0
+16,2024-02-19,1,England,Australia,43,9,1
+16,2024-02-19,1,England,Australia,44,10,0
+16,2024-02-19,1,England,Australia,45,7,0
+16,2024-02-19,1,England,Australia,46,7,1
+16,2024-02-19,1,England,Australia,47,9,0
+16,2024-02-19,1,England,Australia,48,8,0
+16,2024-02-19,1,England,Australia,49,9,0
+16,2024-02-19,1,England,Australia,50,7,1
+16,2024-02-19,2,Australia,England,1,6,0
+16,2024-02-19,2,Australia,England,2,7,0
+16,2024-02-19,2,Australia,England,3,7,0
+16,2024-02-19,2,Australia,England,4,4,0
+16,2024-02-19,2,Australia,England,5,5,0
+16,2024-02-19,2,Australia,England,6,9,1
+16,2024-02-19,2,Australia,England,7,8,0
+16,2024-02-19,2,Australia,England,8,7,0
+16,2024-02-19,2,Australia,England,9,6,1
+16,2024-02-19,2,Australia,England,10,2,0
+16,2024-02-19,2,Australia,England,11,5,1
+16,2024-02-19,2,Australia,England,12,3,0
+16,2024-02-19,2,Australia,England,13,7,0
+16,2024-02-19,2,Australia,England,14,8,0
+16,2024-02-19,2,Australia,England,15,5,0
+16,2024-02-19,2,Australia,England,16,6,0
+16,2024-02-19,2,Australia,England,17,3,1
+16,2024-02-19,2,Australia,England,18,3,0
+16,2024-02-19,2,Australia,England,19,4,0
+16,2024-02-19,2,Australia,England,20,3,0
+16,2024-02-19,2,Australia,England,21,6,0
+16,2024-02-19,2,Australia,England,22,11,0
+16,2024-02-19,2,Australia,England,23,6,0
+16,2024-02-19,2,Australia,England,24,5,1
+16,2024-02-19,2,Australia,England,25,5,0
+16,2024-02-19,2,Australia,England,26,1,0
+16,2024-02-19,2,Australia,England,27,5,1
+16,2024-02-19,2,Australia,England,28,9,0
+16,2024-02-19,2,Australia,England,29,6,1
+16,2024-02-19,2,Australia,England,30,7,0
+16,2024-02-19,2,Australia,England,31,4,0
+16,2024-02-19,2,Australia,England,32,3,0
+16,2024-02-19,2,Australia,England,33,5,2
+16,2024-02-19,2,Australia,England,34,7,0
+16,2024-02-19,2,Australia,England,35,4,0
+16,2024-02-19,2,Australia,England,36,2,0
+16,2024-02-19,2,Australia,England,37,3,0
+16,2024-02-19,2,Australia,England,38,5,0
+16,2024-02-19,2,Australia,England,39,1,0
+16,2024-02-19,2,Australia,England,40,6,0
+16,2024-02-19,2,Australia,England,41,7,0
+16,2024-02-19,2,Australia,England,42,4,0
+16,2024-02-19,2,Australia,England,43,8,1
+17,2024-02-22,1,India,New Zealand,1,5,0
+17,2024-02-22,1,India,New Zealand,2,6,0
+17,2024-02-22,1,India,New Zealand,3,4,0
+17,2024-02-22,1,India,New Zealand,4,10,0
+17,2024-02-22,1,India,New Zealand,5,4,0
+17,2024-02-22,1,India,New Zealand,6,2,0
+17,2024-02-22,1,India,New Zealand,7,3,0
+17,2024-02-22,1,India,New Zealand,8,7,0
+17,2024-02-22,1,India,New Zealand,9,9,0
+17,2024-02-22,1,India,New Zealand,10,5,0
+17,2024-02-22,1,India,New Zealand,11,9,0
+17,2024-02-22,1,India,New Zealand,12,5,0
+17,2024-02-22,1,India,New Zealand,13,5,0
+17,2024-02-22,1,India,New Zealand,14,7,0
+17,2024-02-22,1,India,New Zealand,15,6,0
+17,2024-02-22,1,India,New Zealand,16,6,0
+17,2024-02-22,1,India,New Zealand,17,4,0
+17,2024-02-22,1,India,New Zealand,18,7,1
+17,2024-02-22,1,India,New Zealand,19,5,0
+17,2024-02-22,1,India,New Zealand,20,9,0
+17,2024-02-22,1,India,New Zealand,21,3,0
+17,2024-02-22,1,India,New Zealand,22,12,0
+17,2024-02-22,1,India,New Zealand,23,3,0
+17,2024-02-22,1,India,New Zealand,24,6,1
+17,2024-02-22,1,India,New Zealand,25,6,0
+17,2024-02-22,1,India,New Zealand,26,5,0
+17,2024-02-22,1,India,New Zealand,27,4,0
+17,2024-02-22,1,India,New Zealand,28,5,0
+17,2024-02-22,1,India,New Zealand,29,5,0
+17,2024-02-22,1,India,New Zealand,30,7,0
+17,2024-02-22,1,India,New Zealand,31,6,0
+17,2024-02-22,1,India,New Zealand,32,2,0
+17,2024-02-22,1,India,New Zealand,33,3,0
+17,2024-02-22,1,India,New Zealand,34,2,0
+17,2024-02-22,1,India,New Zealand,35,3,0
+17,2024-02-22,1,India,New Zealand,36,11,0
+17,2024-02-22,1,India,New Zealand,37,5,0
+17,2024-02-22,1,India,New Zealand,38,5,1
+17,2024-02-22,1,India,New Zealand,39,8,0
+17,2024-02-22,1,India,New Zealand,40,3,0
+17,2024-02-22,1,India,New Zealand,41,11,0
+17,2024-02-22,1,India,New Zealand,42,11,0
+17,2024-02-22,1,India,New Zealand,43,8,0
+17,2024-02-22,1,India,New Zealand,44,15,0
+17,2024-02-22,1,India,New Zealand,45,3,0
+17,2024-02-22,1,India,New Zealand,46,6,0
+17,2024-02-22,1,India,New Zealand,47,6,0
+17,2024-02-22,1,India,New Zealand,48,4,0
+17,2024-02-22,1,India,New Zealand,49,13,0
+17,2024-02-22,1,India,New Zealand,50,7,0
+17,2024-02-22,2,New Zealand,India,1,2,0
+17,2024-02-22,2,New Zealand,India,2,5,1
+17,2024-02-22,2,New Zealand,India,3,2,0
+17,2024-02-22,2,New Zealand,India,4,4,0
+17,2024-02-22,2,New Zealand,India,5,3,0
+17,2024-02-22,2,New Zealand,India,6,2,0
+17,2024-02-22,2,New Zealand,India,7,3,0
+17,2024-02-22,2,New Zealand,India,8,5,0
+17,2024-02-22,2,New Zealand,India,9,5,0
+17,2024-02-22,2,New Zealand,India,10,3,0
+17,2024-02-22,2,New Zealand,India,11,5,0
+17,2024-02-22,2,New Zealand,India,12,7,1
+17,2024-02-22,2,New Zealand,India,13,5,0
+17,2024-02-22,2,New Zealand,India,14,6,0
+17,2024-02-22,2,New Zealand,India,15,3,0
+17,2024-02-22,2,New Zealand,India,16,4,0
+17,2024-02-22,2,New Zealand,India,17,5,0
+17,2024-02-22,2,New Zealand,India,18,8,0
+17,2024-02-22,2,New Zealand,India,19,5,0
+17,2024-02-22,2,New Zealand,India,20,4,0
+17,2024-02-22,2,New Zealand,India,21,5,0
+17,2024-02-22,2,New Zealand,India,22,1,0
+17,2024-02-22,2,New Zealand,India,23,4,0
+17,2024-02-22,2,New Zealand,India,24,12,0
+17,2024-02-22,2,New Zealand,India,25,6,0
+17,2024-02-22,2,New Zealand,India,26,5,0
+17,2024-02-22,2,New Zealand,India,27,6,0
+17,2024-02-22,2,New Zealand,India,28,2,1
+17,2024-02-22,2,New Zealand,India,29,4,0
+17,2024-02-22,2,New Zealand,India,30,4,1
+17,2024-02-22,2,New Zealand,India,31,5,0
+17,2024-02-22,2,New Zealand,India,32,4,0
+17,2024-02-22,2,New Zealand,India,33,4,0
+17,2024-02-22,2,New Zealand,India,34,5,0
+17,2024-02-22,2,New Zealand,India,35,1,0
+17,2024-02-22,2,New Zealand,India,36,5,0
+17,2024-02-22,2,New Zealand,India,37,12,0
+17,2024-02-22,2,New Zealand,India,38,3,0
+17,2024-02-22,2,New Zealand,India,39,6,0
+17,2024-02-22,2,New Zealand,India,40,7,0
+17,2024-02-22,2,New Zealand,India,41,11,0
+17,2024-02-22,2,New Zealand,India,42,8,0
+17,2024-02-22,2,New Zealand,India,43,9,1
+17,2024-02-22,2,New Zealand,India,44,6,1
+17,2024-02-22,2,New Zealand,India,45,4,1
+17,2024-02-22,2,New Zealand,India,46,9,1
+17,2024-02-22,2,New Zealand,India,47,5,0
+17,2024-02-22,2,New Zealand,India,48,6,0
+17,2024-02-22,2,New Zealand,India,49,7,0
+17,2024-02-22,2,New Zealand,India,50,9,0
+18,2024-02-25,1,India,South Africa,1,7,0
+18,2024-02-25,1,India,South Africa,2,4,0
+18,2024-02-25,1,India,South Africa,3,6,0
+18,2024-02-25,1,India,South Africa,4,5,0
+18,2024-02-25,1,India,South Africa,5,5,0
+18,2024-02-25,1,India,South Africa,6,6,0
+18,2024-02-25,1,India,South Africa,7,5,1
+18,2024-02-25,1,India,South Africa,8,7,0
+18,2024-02-25,1,India,South Africa,9,6,0
+18,2024-02-25,1,India,South Africa,10,8,0
+18,2024-02-25,1,India,South Africa,11,5,0
+18,2024-02-25,1,India,South Africa,12,9,0
+18,2024-02-25,1,India,South Africa,13,6,1
+18,2024-02-25,1,India,South Africa,14,5,0
+18,2024-02-25,1,India,South Africa,15,10,0
+18,2024-02-25,1,India,South Africa,16,6,0
+18,2024-02-25,1,India,South Africa,17,3,0
+18,2024-02-25,1,India,South Africa,18,2,0
+18,2024-02-25,1,India,South Africa,19,9,0
+18,2024-02-25,1,India,South Africa,20,4,0
+18,2024-02-25,1,India,South Africa,21,4,0
+18,2024-02-25,1,India,South Africa,22,8,0
+18,2024-02-25,1,India,South Africa,23,7,0
+18,2024-02-25,1,India,South Africa,24,5,0
+18,2024-02-25,1,India,South Africa,25,5,0
+18,2024-02-25,1,India,South Africa,26,3,0
+18,2024-02-25,1,India,South Africa,27,5,0
+18,2024-02-25,1,India,South Africa,28,2,0
+18,2024-02-25,1,India,South Africa,29,5,0
+18,2024-02-25,1,India,South Africa,30,4,0
+18,2024-02-25,1,India,South Africa,31,5,0
+18,2024-02-25,1,India,South Africa,32,6,0
+18,2024-02-25,1,India,South Africa,33,11,0
+18,2024-02-25,1,India,South Africa,34,7,0
+18,2024-02-25,1,India,South Africa,35,3,0
+18,2024-02-25,1,India,South Africa,36,5,0
+18,2024-02-25,1,India,South Africa,37,4,0
+18,2024-02-25,1,India,South Africa,38,1,0
+18,2024-02-25,1,India,South Africa,39,3,0
+18,2024-02-25,1,India,South Africa,40,1,0
+18,2024-02-25,1,India,South Africa,41,11,0
+18,2024-02-25,1,India,South Africa,42,13,1
+18,2024-02-25,1,India,South Africa,43,3,0
+18,2024-02-25,1,India,South Africa,44,7,0
+18,2024-02-25,1,India,South Africa,45,3,1
+18,2024-02-25,1,India,South Africa,46,8,0
+18,2024-02-25,1,India,South Africa,47,11,0
+18,2024-02-25,1,India,South Africa,48,9,0
+18,2024-02-25,1,India,South Africa,49,3,0
+18,2024-02-25,1,India,South Africa,50,7,1
+18,2024-02-25,2,South Africa,India,1,5,0
+18,2024-02-25,2,South Africa,India,2,5,0
+18,2024-02-25,2,South Africa,India,3,4,0
+18,2024-02-25,2,South Africa,India,4,5,0
+18,2024-02-25,2,South Africa,India,5,7,0
+18,2024-02-25,2,South Africa,India,6,6,0
+18,2024-02-25,2,South Africa,India,7,6,0
+18,2024-02-25,2,South Africa,India,8,5,0
+18,2024-02-25,2,South Africa,India,9,2,0
+18,2024-02-25,2,South Africa,India,10,3,1
+18,2024-02-25,2,South Africa,India,11,2,0
+18,2024-02-25,2,South Africa,India,12,6,0
+18,2024-02-25,2,South Africa,India,13,4,0
+18,2024-02-25,2,South Africa,India,14,6,0
+18,2024-02-25,2,South Africa,India,15,8,1
+18,2024-02-25,2,South Africa,India,16,6,0
+18,2024-02-25,2,South Africa,India,17,2,0
+18,2024-02-25,2,South Africa,India,18,5,0
+18,2024-02-25,2,South Africa,India,19,9,0
+18,2024-02-25,2,South Africa,India,20,3,0
+18,2024-02-25,2,South Africa,India,21,9,0
+18,2024-02-25,2,South Africa,India,22,3,0
+18,2024-02-25,2,South Africa,India,23,9,0
+18,2024-02-25,2,South Africa,India,24,3,0
+18,2024-02-25,2,South Africa,India,25,2,0
+18,2024-02-25,2,South Africa,India,26,6,0
+18,2024-02-25,2,South Africa,India,27,3,2
+18,2024-02-25,2,South Africa,India,28,3,0
+18,2024-02-25,2,South Africa,India,29,3,0
+18,2024-02-25,2,South Africa,India,30,3,0
+18,2024-02-25,2,South Africa,India,31,4,0
+18,2024-02-25,2,South Africa,India,32,8,1
+18,2024-02-25,2,South Africa,India,33,5,0
+18,2024-02-25,2,South Africa,India,34,3,0
+18,2024-02-25,2,South Africa,India,35,7,0
+18,2024-02-25,2,South Africa,India,36,6,0
+18,2024-02-25,2,South Africa,India,37,9,0
+18,2024-02-25,2,South Africa,India,38,5,0
+18,2024-02-25,2,South Africa,India,39,4,0
+18,2024-02-25,2,South Africa,India,40,2,0
+18,2024-02-25,2,South Africa,India,41,9,1
+18,2024-02-25,2,South Africa,India,42,7,0
+18,2024-02-25,2,South Africa,India,43,8,0
+18,2024-02-25,2,South Africa,India,44,13,0
+18,2024-02-25,2,South Africa,India,45,7,0
+18,2024-02-25,2,South Africa,India,46,10,2
+18,2024-02-25,2,South Africa,India,47,9,1
+18,2024-02-25,2,South Africa,India,48,8,0
+18,2024-02-25,2,South Africa,India,49,6,0
+18,2024-02-25,2,South Africa,India,50,3,0
+19,2024-02-28,1,Australia,England,1,7,0
+19,2024-02-28,1,Australia,England,2,7,0
+19,2024-02-28,1,Australia,England,3,5,1
+19,2024-02-28,1,Australia,England,4,5,0
+19,2024-02-28,1,Australia,England,5,8,0
+19,2024-02-28,1,Australia,England,6,12,0
+19,2024-02-28,1,Australia,England,7,7,0
+19,2024-02-28,1,Australia,England,8,5,0
+19,2024-02-28,1,Australia,England,9,5,0
+19,2024-02-28,1,Australia,England,10,6,0
+19,2024-02-28,1,Australia,England,11,6,0
+19,2024-02-28,1,Australia,England,12,5,0
+19,2024-02-28,1,Australia,England,13,7,0
+19,2024-02-28,1,Australia,England,14,6,0
+19,2024-02-28,1,Australia,England,15,3,0
+19,2024-02-28,1,Australia,England,16,6,1
+19,2024-02-28,1,Australia,England,17,5,0
+19,2024-02-28,1,Australia,England,18,8,1
+19,2024-02-28,1,Australia,England,19,5,0
+19,2024-02-28,1,Australia,England,20,5,0
+19,2024-02-28,1,Australia,England,21,7,0
+19,2024-02-28,1,Australia,England,22,8,0
+19,2024-02-28,1,Australia,England,23,5,0
+19,2024-02-28,1,Australia,England,24,5,0
+19,2024-02-28,1,Australia,England,25,7,0
+19,2024-02-28,1,Australia,England,26,6,0
+19,2024-02-28,1,Australia,England,27,9,0
+19,2024-02-28,1,Australia,England,28,6,0
+19,2024-02-28,1,Australia,England,29,5,0
+19,2024-02-28,1,Australia,England,30,8,0
+19,2024-02-28,1,Australia,England,31,1,0
+19,2024-02-28,1,Australia,England,32,6,0
+19,2024-02-28,1,Australia,England,33,4,0
+19,2024-02-28,1,Australia,England,34,9,0
+19,2024-02-28,1,Australia,England,35,4,0
+19,2024-02-28,1,Australia,England,36,6,0
+19,2024-02-28,1,Australia,England,37,6,0
+19,2024-02-28,1,Australia,England,38,5,0
+19,2024-02-28,1,Australia,England,39,6,0
+19,2024-02-28,1,Australia,England,40,2,0
+19,2024-02-28,1,Australia,England,41,9,0
+19,2024-02-28,1,Australia,England,42,7,0
+19,2024-02-28,1,Australia,England,43,12,1
+19,2024-02-28,1,Australia,England,44,11,0
+19,2024-02-28,1,Australia,England,45,6,0
+19,2024-02-28,1,Australia,England,46,11,0
+19,2024-02-28,1,Australia,England,47,11,0
+19,2024-02-28,1,Australia,England,48,5,1
+19,2024-02-28,1,Australia,England,49,12,0
+19,2024-02-28,1,Australia,England,50,8,0
+19,2024-02-28,2,England,Australia,1,5,0
+19,2024-02-28,2,England,Australia,2,6,0
+19,2024-02-28,2,England,Australia,3,7,0
+19,2024-02-28,2,England,Australia,4,3,0
+19,2024-02-28,2,England,Australia,5,6,0
+19,2024-02-28,2,England,Australia,6,3,0
+19,2024-02-28,2,England,Australia,7,2,0
+19,2024-02-28,2,England,Australia,8,3,0
+19,2024-02-28,2,England,Australia,9,5,1
+19,2024-02-28,2,England,Australia,10,6,0
+19,2024-02-28,2,England,Australia,11,6,0
+19,2024-02-28,2,England,Australia,12,5,0
+19,2024-02-28,2,England,Australia,13,4,0
+19,2024-02-28,2,England,Australia,14,8,0
+19,2024-02-28,2,England,Australia,15,3,0
+19,2024-02-28,2,England,Australia,16,6,0
+19,2024-02-28,2,England,Australia,17,6,0
+19,2024-02-28,2,England,Australia,18,3,0
+19,2024-02-28,2,England,Australia,19,3,1
+19,2024-02-28,2,England,Australia,20,5,0
+19,2024-02-28,2,England,Australia,21,5,1
+19,2024-02-28,2,England,Australia,22,2,0
+19,2024-02-28,2,England,Australia,23,5,0
+19,2024-02-28,2,England,Australia,24,4,0
+19,2024-02-28,2,England,Australia,25,5,0
+19,2024-02-28,2,England,Australia,26,3,0
+19,2024-02-28,2,England,Australia,27,9,0
+19,2024-02-28,2,England,Australia,28,6,0
+19,2024-02-28,2,England,Australia,29,9,0
+19,2024-02-28,2,England,Australia,30,7,0
+19,2024-02-28,2,England,Australia,31,5,0
+19,2024-02-28,2,England,Australia,32,5,0
+19,2024-02-28,2,England,Australia,33,3,0
+19,2024-02-28,2,England,Australia,34,3,0
+19,2024-02-28,2,England,Australia,35,2,0
+19,2024-02-28,2,England,Australia,36,5,0
+19,2024-02-28,2,England,Australia,37,4,0
+19,2024-02-28,2,England,Australia,38,6,1
+19,2024-02-28,2,England,Australia,39,5,0
+19,2024-02-28,2,England,Australia,40,5,0
+19,2024-02-28,2,England,Australia,41,11,0
+19,2024-02-28,2,England,Australia,42,9,1
+19,2024-02-28,2,England,Australia,43,11,0
+19,2024-02-28,2,England,Australia,44,10,1
+19,2024-02-28,2,England,Australia,45,12,0
+19,2024-02-28,2,England,Australia,46,14,0
+19,2024-02-28,2,England,Australia,47,3,0
+19,2024-02-28,2,England,Australia,48,7,0
+19,2024-02-28,2,England,Australia,49,7,0
+19,2024-02-28,2,England,Australia,50,6,0
+20,2024-03-02,1,South Africa,Australia,1,6,0
+20,2024-03-02,1,South Africa,Australia,2,5,0
+20,2024-03-02,1,South Africa,Australia,3,6,0
+20,2024-03-02,1,South Africa,Australia,4,3,0
+20,2024-03-02,1,South Africa,Australia,5,3,0
+20,2024-03-02,1,South Africa,Australia,6,8,0
+20,2024-03-02,1,South Africa,Australia,7,6,0
+20,2024-03-02,1,South Africa,Australia,8,3,1
+20,2024-03-02,1,South Africa,Australia,9,3,0
+20,2024-03-02,1,South Africa,Australia,10,2,0
+20,2024-03-02,1,South Africa,Australia,11,5,0
+20,2024-03-02,1,South Africa,Australia,12,7,0
+20,2024-03-02,1,South Africa,Australia,13,5,0
+20,2024-03-02,1,South Africa,Australia,14,6,0
+20,2024-03-02,1,South Africa,Australia,15,5,0
+20,2024-03-02,1,South Africa,Australia,16,5,1
+20,2024-03-02,1,South Africa,Australia,17,3,0
+20,2024-03-02,1,South Africa,Australia,18,8,1
+20,2024-03-02,1,South Africa,Australia,19,5,0
+20,2024-03-02,1,South Africa,Australia,20,6,0
+20,2024-03-02,1,South Africa,Australia,21,2,0
+20,2024-03-02,1,South Africa,Australia,22,3,1
+20,2024-03-02,1,South Africa,Australia,23,6,0
+20,2024-03-02,1,South Africa,Australia,24,8,0
+20,2024-03-02,1,South Africa,Australia,25,7,0
+20,2024-03-02,1,South Africa,Australia,26,3,0
+20,2024-03-02,1,South Africa,Australia,27,5,0
+20,2024-03-02,1,South Africa,Australia,28,3,0
+20,2024-03-02,1,South Africa,Australia,29,2,0
+20,2024-03-02,1,South Africa,Australia,30,3,0
+20,2024-03-02,1,South Africa,Australia,31,4,0
+20,2024-03-02,1,South Africa,Australia,32,7,1
+20,2024-03-02,1,South Africa,Australia,33,3,0
+20,2024-03-02,1,South Africa,Australia,34,7,0
+20,2024-03-02,1,South Africa,Australia,35,2,0
+20,2024-03-02,1,South Africa,Australia,36,3,0
+20,2024-03-02,1,South Africa,Australia,37,2,0
+20,2024-03-02,1,South Africa,Australia,38,7,1
+20,2024-03-02,1,South Africa,Australia,39,4,1
+20,2024-03-02,1,South Africa,Australia,40,7,0
+20,2024-03-02,1,South Africa,Australia,41,8,0
+20,2024-03-02,1,South Africa,Australia,42,9,0
+20,2024-03-02,1,South Africa,Australia,43,3,1
+20,2024-03-02,1,South Africa,Australia,44,6,0
+20,2024-03-02,1,South Africa,Australia,45,5,0
+20,2024-03-02,1,South Africa,Australia,46,5,1
+20,2024-03-02,1,South Africa,Australia,47,5,0
+20,2024-03-02,1,South Africa,Australia,48,6,0
+20,2024-03-02,1,South Africa,Australia,49,8,0
+20,2024-03-02,1,South Africa,Australia,50,4,0
+20,2024-03-02,2,Australia,South Africa,1,6,0
+20,2024-03-02,2,Australia,South Africa,2,8,0
+20,2024-03-02,2,Australia,South Africa,3,6,0
+20,2024-03-02,2,Australia,South Africa,4,4,0
+20,2024-03-02,2,Australia,South Africa,5,2,0
+20,2024-03-02,2,Australia,South Africa,6,3,0
+20,2024-03-02,2,Australia,South Africa,7,7,0
+20,2024-03-02,2,Australia,South Africa,8,6,0
+20,2024-03-02,2,Australia,South Africa,9,7,0
+20,2024-03-02,2,Australia,South Africa,10,7,1
+20,2024-03-02,2,Australia,South Africa,11,8,0
+20,2024-03-02,2,Australia,South Africa,12,8,0
+20,2024-03-02,2,Australia,South Africa,13,8,0
+20,2024-03-02,2,Australia,South Africa,14,5,0
+20,2024-03-02,2,Australia,South Africa,15,8,0
+20,2024-03-02,2,Australia,South Africa,16,6,0
+20,2024-03-02,2,Australia,South Africa,17,6,0
+20,2024-03-02,2,Australia,South Africa,18,4,0
+20,2024-03-02,2,Australia,South Africa,19,13,0
+20,2024-03-02,2,Australia,South Africa,20,4,0
+20,2024-03-02,2,Australia,South Africa,21,7,0
+20,2024-03-02,2,Australia,South Africa,22,4,0
+20,2024-03-02,2,Australia,South Africa,23,6,0
+20,2024-03-02,2,Australia,South Africa,24,6,0
+20,2024-03-02,2,Australia,South Africa,25,6,0
+20,2024-03-02,2,Australia,South Africa,26,5,0
+20,2024-03-02,2,Australia,South Africa,27,8,0
+20,2024-03-02,2,Australia,South Africa,28,6,0
+20,2024-03-02,2,Australia,South Africa,29,14,0
+20,2024-03-02,2,Australia,South Africa,30,2,0
+20,2024-03-02,2,Australia,South Africa,31,11,0
+20,2024-03-02,2,Australia,South Africa,32,2,0
+20,2024-03-02,2,Australia,South Africa,33,3,0
+20,2024-03-02,2,Australia,South Africa,34,8,0
+20,2024-03-02,2,Australia,South Africa,35,8,0
+20,2024-03-02,2,Australia,South Africa,36,4,1
+20,2024-03-02,2,Australia,South Africa,37,4,0
+20,2024-03-02,2,Australia,South Africa,38,7,0
+20,2024-03-02,2,Australia,South Africa,39,3,0
+20,2024-03-02,2,Australia,South Africa,40,4,0
+20,2024-03-02,2,Australia,South Africa,41,9,0
+21,2024-03-05,1,India,England,1,12,0
+21,2024-03-05,1,India,England,2,6,0
+21,2024-03-05,1,India,England,3,3,0
+21,2024-03-05,1,India,England,4,8,0
+21,2024-03-05,1,India,England,5,5,0
+21,2024-03-05,1,India,England,6,7,0
+21,2024-03-05,1,India,England,7,4,1
+21,2024-03-05,1,India,England,8,3,0
+21,2024-03-05,1,India,England,9,3,0
+21,2024-03-05,1,India,England,10,4,0
+21,2024-03-05,1,India,England,11,5,0
+21,2024-03-05,1,India,England,12,6,0
+21,2024-03-05,1,India,England,13,7,1
+21,2024-03-05,1,India,England,14,5,0
+21,2024-03-05,1,India,England,15,6,0
+21,2024-03-05,1,India,England,16,5,0
+21,2024-03-05,1,India,England,17,5,0
+21,2024-03-05,1,India,England,18,5,0
+21,2024-03-05,1,India,England,19,2,0
+21,2024-03-05,1,India,England,20,11,0
+21,2024-03-05,1,India,England,21,5,0
+21,2024-03-05,1,India,England,22,4,0
+21,2024-03-05,1,India,England,23,7,0
+21,2024-03-05,1,India,England,24,4,0
+21,2024-03-05,1,India,England,25,8,0
+21,2024-03-05,1,India,England,26,8,0
+21,2024-03-05,1,India,England,27,9,0
+21,2024-03-05,1,India,England,28,8,0
+21,2024-03-05,1,India,England,29,9,0
+21,2024-03-05,1,India,England,30,10,1
+21,2024-03-05,1,India,England,31,7,0
+21,2024-03-05,1,India,England,32,6,0
+21,2024-03-05,1,India,England,33,7,0
+21,2024-03-05,1,India,England,34,4,1
+21,2024-03-05,1,India,England,35,4,0
+21,2024-03-05,1,India,England,36,6,0
+21,2024-03-05,1,India,England,37,9,0
+21,2024-03-05,1,India,England,38,4,0
+21,2024-03-05,1,India,England,39,6,0
+21,2024-03-05,1,India,England,40,10,0
+21,2024-03-05,1,India,England,41,10,2
+21,2024-03-05,1,India,England,42,7,0
+21,2024-03-05,1,India,England,43,12,0
+21,2024-03-05,1,India,England,44,3,0
+21,2024-03-05,1,India,England,45,8,0
+21,2024-03-05,1,India,England,46,8,1
+21,2024-03-05,1,India,England,47,11,0
+21,2024-03-05,1,India,England,48,10,0
+21,2024-03-05,1,India,England,49,11,0
+21,2024-03-05,1,India,England,50,6,0
+21,2024-03-05,2,England,India,1,4,0
+21,2024-03-05,2,England,India,2,3,0
+21,2024-03-05,2,England,India,3,11,0
+21,2024-03-05,2,England,India,4,9,0
+21,2024-03-05,2,England,India,5,2,0
+21,2024-03-05,2,England,India,6,2,0
+21,2024-03-05,2,England,India,7,5,0
+21,2024-03-05,2,England,India,8,3,0
+21,2024-03-05,2,England,India,9,6,0
+21,2024-03-05,2,England,India,10,5,0
+21,2024-03-05,2,England,India,11,8,0
+21,2024-03-05,2,England,India,12,5,0
+21,2024-03-05,2,England,India,13,9,0
+21,2024-03-05,2,England,India,14,4,0
+21,2024-03-05,2,England,India,15,7,0
+21,2024-03-05,2,England,India,16,5,0
+21,2024-03-05,2,England,India,17,4,0
+21,2024-03-05,2,England,India,18,0,0
+21,2024-03-05,2,England,India,19,7,0
+21,2024-03-05,2,England,India,20,5,0
+21,2024-03-05,2,England,India,21,5,0
+21,2024-03-05,2,England,India,22,2,0
+21,2024-03-05,2,England,India,23,3,0
+21,2024-03-05,2,England,India,24,4,0
+21,2024-03-05,2,England,India,25,3,0
+21,2024-03-05,2,England,India,26,4,0
+21,2024-03-05,2,England,India,27,11,0
+21,2024-03-05,2,England,India,28,8,0
+21,2024-03-05,2,England,India,29,7,0
+21,2024-03-05,2,England,India,30,6,0
+21,2024-03-05,2,England,India,31,1,0
+21,2024-03-05,2,England,India,32,10,0
+21,2024-03-05,2,England,India,33,3,0
+21,2024-03-05,2,England,India,34,4,1
+21,2024-03-05,2,England,India,35,6,0
+21,2024-03-05,2,England,India,36,3,0
+21,2024-03-05,2,England,India,37,3,0
+21,2024-03-05,2,England,India,38,5,0
+21,2024-03-05,2,England,India,39,2,0
+21,2024-03-05,2,England,India,40,2,0
+21,2024-03-05,2,England,India,41,4,1
+21,2024-03-05,2,England,India,42,6,0
+21,2024-03-05,2,England,India,43,5,0
+21,2024-03-05,2,England,India,44,4,0
+21,2024-03-05,2,England,India,45,5,0
+21,2024-03-05,2,England,India,46,11,2
+21,2024-03-05,2,England,India,47,8,0
+21,2024-03-05,2,England,India,48,8,0
+21,2024-03-05,2,England,India,49,7,1
+21,2024-03-05,2,England,India,50,11,0
+22,2024-03-08,1,South Africa,India,1,5,0
+22,2024-03-08,1,South Africa,India,2,3,0
+22,2024-03-08,1,South Africa,India,3,6,0
+22,2024-03-08,1,South Africa,India,4,7,0
+22,2024-03-08,1,South Africa,India,5,6,0
+22,2024-03-08,1,South Africa,India,6,4,0
+22,2024-03-08,1,South Africa,India,7,5,0
+22,2024-03-08,1,South Africa,India,8,9,0
+22,2024-03-08,1,South Africa,India,9,5,0
+22,2024-03-08,1,South Africa,India,10,6,0
+22,2024-03-08,1,South Africa,India,11,3,0
+22,2024-03-08,1,South Africa,India,12,1,0
+22,2024-03-08,1,South Africa,India,13,5,0
+22,2024-03-08,1,South Africa,India,14,4,0
+22,2024-03-08,1,South Africa,India,15,5,0
+22,2024-03-08,1,South Africa,India,16,1,0
+22,2024-03-08,1,South Africa,India,17,2,0
+22,2024-03-08,1,South Africa,India,18,4,1
+22,2024-03-08,1,South Africa,India,19,4,0
+22,2024-03-08,1,South Africa,India,20,5,0
+22,2024-03-08,1,South Africa,India,21,4,1
+22,2024-03-08,1,South Africa,India,22,5,0
+22,2024-03-08,1,South Africa,India,23,3,1
+22,2024-03-08,1,South Africa,India,24,6,1
+22,2024-03-08,1,South Africa,India,25,4,0
+22,2024-03-08,1,South Africa,India,26,7,0
+22,2024-03-08,1,South Africa,India,27,3,1
+22,2024-03-08,1,South Africa,India,28,4,1
+22,2024-03-08,1,South Africa,India,29,4,0
+22,2024-03-08,1,South Africa,India,30,1,0
+22,2024-03-08,1,South Africa,India,31,6,0
+22,2024-03-08,1,South Africa,India,32,2,0
+22,2024-03-08,1,South Africa,India,33,4,1
+22,2024-03-08,1,South Africa,India,34,5,1
+22,2024-03-08,1,South Africa,India,35,5,0
+22,2024-03-08,1,South Africa,India,36,5,0
+22,2024-03-08,1,South Africa,India,37,3,0
+22,2024-03-08,1,South Africa,India,38,3,0
+22,2024-03-08,1,South Africa,India,39,1,0
+22,2024-03-08,1,South Africa,India,40,6,0
+22,2024-03-08,1,South Africa,India,41,5,0
+22,2024-03-08,1,South Africa,India,42,13,0
+22,2024-03-08,1,South Africa,India,43,7,1
+22,2024-03-08,1,South Africa,India,44,7,0
+22,2024-03-08,1,South Africa,India,45,12,0
+22,2024-03-08,1,South Africa,India,46,10,0
+22,2024-03-08,1,South Africa,India,47,7,0
+22,2024-03-08,1,South Africa,India,48,3,0
+22,2024-03-08,1,South Africa,India,49,9,0
+22,2024-03-08,1,South Africa,India,50,6,1
+22,2024-03-08,2,India,South Africa,1,4,0
+22,2024-03-08,2,India,South Africa,2,5,0
+22,2024-03-08,2,India,South Africa,3,4,0
+22,2024-03-08,2,India,South Africa,4,3,1
+22,2024-03-08,2,India,South Africa,5,4,0
+22,2024-03-08,2,India,South Africa,6,5,0
+22,2024-03-08,2,India,South Africa,7,2,0
+22,2024-03-08,2,India,South Africa,8,10,0
+22,2024-03-08,2,India,South Africa,9,4,0
+22,2024-03-08,2,India,South Africa,10,6,0
+22,2024-03-08,2,India,South Africa,11,6,0
+22,2024-03-08,2,India,South Africa,12,3,0
+22,2024-03-08,2,India,South Africa,13,4,0
+22,2024-03-08,2,India,South Africa,14,9,0
+22,2024-03-08,2,India,South Africa,15,3,0
+22,2024-03-08,2,India,South Africa,16,10,0
+22,2024-03-08,2,India,South Africa,17,3,0
+22,2024-03-08,2,India,South Africa,18,8,0
+22,2024-03-08,2,India,South Africa,19,5,0
+22,2024-03-08,2,India,South Africa,20,9,0
+22,2024-03-08,2,India,South Africa,21,4,0
+22,2024-03-08,2,India,South Africa,22,2,0
+22,2024-03-08,2,India,South Africa,23,7,0
+22,2024-03-08,2,India,South Africa,24,5,0
+22,2024-03-08,2,India,South Africa,25,5,1
+22,2024-03-08,2,India,South Africa,26,4,0
+22,2024-03-08,2,India,South Africa,27,3,0
+22,2024-03-08,2,India,South Africa,28,6,0
+22,2024-03-08,2,India,South Africa,29,6,0
+22,2024-03-08,2,India,South Africa,30,7,0
+22,2024-03-08,2,India,South Africa,31,2,0
+22,2024-03-08,2,India,South Africa,32,7,0
+22,2024-03-08,2,India,South Africa,33,8,0
+22,2024-03-08,2,India,South Africa,34,6,0
+22,2024-03-08,2,India,South Africa,35,6,0
+22,2024-03-08,2,India,South Africa,36,3,0
+22,2024-03-08,2,India,South Africa,37,6,0
+22,2024-03-08,2,India,South Africa,38,6,0
+22,2024-03-08,2,India,South Africa,39,4,1
+22,2024-03-08,2,India,South Africa,40,0,0
+22,2024-03-08,2,India,South Africa,41,9,0
+22,2024-03-08,2,India,South Africa,42,5,0
+22,2024-03-08,2,India,South Africa,43,5,0
+22,2024-03-08,2,India,South Africa,44,9,1
+22,2024-03-08,2,India,South Africa,45,6,0
+22,2024-03-08,2,India,South Africa,46,8,0
+22,2024-03-08,2,India,South Africa,47,9,0
+23,2024-03-11,1,New Zealand,Australia,1,5,0
+23,2024-03-11,1,New Zealand,Australia,2,4,0
+23,2024-03-11,1,New Zealand,Australia,3,3,0
+23,2024-03-11,1,New Zealand,Australia,4,4,0
+23,2024-03-11,1,New Zealand,Australia,5,4,0
+23,2024-03-11,1,New Zealand,Australia,6,7,0
+23,2024-03-11,1,New Zealand,Australia,7,5,2
+23,2024-03-11,1,New Zealand,Australia,8,3,0
+23,2024-03-11,1,New Zealand,Australia,9,1,0
+23,2024-03-11,1,New Zealand,Australia,10,2,0
+23,2024-03-11,1,New Zealand,Australia,11,8,0
+23,2024-03-11,1,New Zealand,Australia,12,7,0
+23,2024-03-11,1,New Zealand,Australia,13,7,0
+23,2024-03-11,1,New Zealand,Australia,14,8,0
+23,2024-03-11,1,New Zealand,Australia,15,6,0
+23,2024-03-11,1,New Zealand,Australia,16,2,0
+23,2024-03-11,1,New Zealand,Australia,17,4,0
+23,2024-03-11,1,New Zealand,Australia,18,5,0
+23,2024-03-11,1,New Zealand,Australia,19,1,0
+23,2024-03-11,1,New Zealand,Australia,20,3,0
+23,2024-03-11,1,New Zealand,Australia,21,7,0
+23,2024-03-11,1,New Zealand,Australia,22,1,0
+23,2024-03-11,1,New Zealand,Australia,23,2,1
+23,2024-03-11,1,New Zealand,Australia,24,3,0
+23,2024-03-11,1,New Zealand,Australia,25,3,0
+23,2024-03-11,1,New Zealand,Australia,26,3,0
+23,2024-03-11,1,New Zealand,Australia,27,3,0
+23,2024-03-11,1,New Zealand,Australia,28,2,1
+23,2024-03-11,1,New Zealand,Australia,29,4,0
+23,2024-03-11,1,New Zealand,Australia,30,0,0
+23,2024-03-11,1,New Zealand,Australia,31,5,0
+23,2024-03-11,1,New Zealand,Australia,32,4,1
+23,2024-03-11,1,New Zealand,Australia,33,5,0
+23,2024-03-11,1,New Zealand,Australia,34,4,1
+23,2024-03-11,1,New Zealand,Australia,35,5,0
+23,2024-03-11,1,New Zealand,Australia,36,7,0
+23,2024-03-11,1,New Zealand,Australia,37,4,0
+23,2024-03-11,1,New Zealand,Australia,38,2,0
+23,2024-03-11,1,New Zealand,Australia,39,2,0
+23,2024-03-11,1,New Zealand,Australia,40,3,1
+23,2024-03-11,1,New Zealand,Australia,41,6,1
+23,2024-03-11,1,New Zealand,Australia,42,7,0
+23,2024-03-11,1,New Zealand,Australia,43,8,0
+23,2024-03-11,1,New Zealand,Australia,44,8,0
+23,2024-03-11,1,New Zealand,Australia,45,6,0
+23,2024-03-11,1,New Zealand,Australia,46,6,0
+23,2024-03-11,1,New Zealand,Australia,47,9,0
+23,2024-03-11,1,New Zealand,Australia,48,6,0
+23,2024-03-11,1,New Zealand,Australia,49,8,0
+23,2024-03-11,1,New Zealand,Australia,50,3,0
+23,2024-03-11,2,Australia,New Zealand,1,3,0
+23,2024-03-11,2,Australia,New Zealand,2,7,0
+23,2024-03-11,2,Australia,New Zealand,3,4,0
+23,2024-03-11,2,Australia,New Zealand,4,6,0
+23,2024-03-11,2,Australia,New Zealand,5,7,0
+23,2024-03-11,2,Australia,New Zealand,6,5,0
+23,2024-03-11,2,Australia,New Zealand,7,6,0
+23,2024-03-11,2,Australia,New Zealand,8,4,1
+23,2024-03-11,2,Australia,New Zealand,9,11,0
+23,2024-03-11,2,Australia,New Zealand,10,5,0
+23,2024-03-11,2,Australia,New Zealand,11,6,0
+23,2024-03-11,2,Australia,New Zealand,12,12,1
+23,2024-03-11,2,Australia,New Zealand,13,4,1
+23,2024-03-11,2,Australia,New Zealand,14,4,0
+23,2024-03-11,2,Australia,New Zealand,15,6,0
+23,2024-03-11,2,Australia,New Zealand,16,1,0
+23,2024-03-11,2,Australia,New Zealand,17,5,0
+23,2024-03-11,2,Australia,New Zealand,18,6,0
+23,2024-03-11,2,Australia,New Zealand,19,7,0
+23,2024-03-11,2,Australia,New Zealand,20,12,0
+23,2024-03-11,2,Australia,New Zealand,21,4,0
+23,2024-03-11,2,Australia,New Zealand,22,4,0
+23,2024-03-11,2,Australia,New Zealand,23,4,0
+23,2024-03-11,2,Australia,New Zealand,24,9,0
+23,2024-03-11,2,Australia,New Zealand,25,2,0
+23,2024-03-11,2,Australia,New Zealand,26,7,0
+23,2024-03-11,2,Australia,New Zealand,27,6,0
+23,2024-03-11,2,Australia,New Zealand,28,7,0
+23,2024-03-11,2,Australia,New Zealand,29,5,0
+23,2024-03-11,2,Australia,New Zealand,30,7,0
+23,2024-03-11,2,Australia,New Zealand,31,5,0
+23,2024-03-11,2,Australia,New Zealand,32,6,1
+23,2024-03-11,2,Australia,New Zealand,33,3,0
+23,2024-03-11,2,Australia,New Zealand,34,5,1
+23,2024-03-11,2,Australia,New Zealand,35,5,0
+23,2024-03-11,2,Australia,New Zealand,36,9,0
+23,2024-03-11,2,Australia,New Zealand,37,2,0
+23,2024-03-11,2,Australia,New Zealand,38,3,0
+23,2024-03-11,2,Australia,New Zealand,39,6,1
+23,2024-03-11,2,Australia,New Zealand,40,5,0
+23,2024-03-11,2,Australia,New Zealand,41,8,1
+24,2024-03-14,1,India,Australia,1,7,0
+24,2024-03-14,1,India,Australia,2,2,0
+24,2024-03-14,1,India,Australia,3,5,2
+24,2024-03-14,1,India,Australia,4,3,0
+24,2024-03-14,1,India,Australia,5,5,1
+24,2024-03-14,1,India,Australia,6,9,0
+24,2024-03-14,1,India,Australia,7,6,0
+24,2024-03-14,1,India,Australia,8,6,0
+24,2024-03-14,1,India,Australia,9,4,0
+24,2024-03-14,1,India,Australia,10,4,0
+24,2024-03-14,1,India,Australia,11,7,0
+24,2024-03-14,1,India,Australia,12,5,1
+24,2024-03-14,1,India,Australia,13,2,0
+24,2024-03-14,1,India,Australia,14,3,0
+24,2024-03-14,1,India,Australia,15,7,0
+24,2024-03-14,1,India,Australia,16,6,0
+24,2024-03-14,1,India,Australia,17,7,0
+24,2024-03-14,1,India,Australia,18,6,0
+24,2024-03-14,1,India,Australia,19,7,0
+24,2024-03-14,1,India,Australia,20,3,1
+24,2024-03-14,1,India,Australia,21,3,0
+24,2024-03-14,1,India,Australia,22,5,0
+24,2024-03-14,1,India,Australia,23,8,0
+24,2024-03-14,1,India,Australia,24,3,0
+24,2024-03-14,1,India,Australia,25,5,1
+24,2024-03-14,1,India,Australia,26,1,0
+24,2024-03-14,1,India,Australia,27,7,0
+24,2024-03-14,1,India,Australia,28,4,0
+24,2024-03-14,1,India,Australia,29,7,0
+24,2024-03-14,1,India,Australia,30,1,0
+24,2024-03-14,1,India,Australia,31,9,0
+24,2024-03-14,1,India,Australia,32,3,0
+24,2024-03-14,1,India,Australia,33,3,0
+24,2024-03-14,1,India,Australia,34,5,0
+24,2024-03-14,1,India,Australia,35,5,0
+24,2024-03-14,1,India,Australia,36,3,0
+24,2024-03-14,1,India,Australia,37,3,1
+24,2024-03-14,1,India,Australia,38,4,0
+24,2024-03-14,1,India,Australia,39,6,0
+24,2024-03-14,1,India,Australia,40,2,0
+24,2024-03-14,1,India,Australia,41,8,0
+24,2024-03-14,1,India,Australia,42,8,0
+24,2024-03-14,1,India,Australia,43,8,0
+24,2024-03-14,1,India,Australia,44,12,1
+24,2024-03-14,1,India,Australia,45,6,0
+24,2024-03-14,1,India,Australia,46,7,0
+24,2024-03-14,1,India,Australia,47,6,0
+24,2024-03-14,1,India,Australia,48,5,1
+24,2024-03-14,1,India,Australia,49,9,1
+24,2024-03-14,2,Australia,India,1,8,0
+24,2024-03-14,2,Australia,India,2,5,0
+24,2024-03-14,2,Australia,India,3,4,0
+24,2024-03-14,2,Australia,India,4,7,0
+24,2024-03-14,2,Australia,India,5,4,0
+24,2024-03-14,2,Australia,India,6,2,0
+24,2024-03-14,2,Australia,India,7,2,0
+24,2024-03-14,2,Australia,India,8,3,0
+24,2024-03-14,2,Australia,India,9,3,1
+24,2024-03-14,2,Australia,India,10,6,0
+24,2024-03-14,2,Australia,India,11,7,0
+24,2024-03-14,2,Australia,India,12,6,0
+24,2024-03-14,2,Australia,India,13,3,0
+24,2024-03-14,2,Australia,India,14,4,0
+24,2024-03-14,2,Australia,India,15,2,0
+24,2024-03-14,2,Australia,India,16,4,0
+24,2024-03-14,2,Australia,India,17,5,0
+24,2024-03-14,2,Australia,India,18,5,0
+24,2024-03-14,2,Australia,India,19,5,0
+24,2024-03-14,2,Australia,India,20,7,0
+24,2024-03-14,2,Australia,India,21,4,0
+24,2024-03-14,2,Australia,India,22,5,0
+24,2024-03-14,2,Australia,India,23,5,0
+24,2024-03-14,2,Australia,India,24,3,0
+24,2024-03-14,2,Australia,India,25,10,0
+24,2024-03-14,2,Australia,India,26,4,1
+24,2024-03-14,2,Australia,India,27,7,0
+24,2024-03-14,2,Australia,India,28,4,0
+24,2024-03-14,2,Australia,India,29,4,1
+24,2024-03-14,2,Australia,India,30,4,0
+24,2024-03-14,2,Australia,India,31,3,0
+24,2024-03-14,2,Australia,India,32,5,0
+24,2024-03-14,2,Australia,India,33,7,0
+24,2024-03-14,2,Australia,India,34,4,0
+24,2024-03-14,2,Australia,India,35,4,0
+24,2024-03-14,2,Australia,India,36,6,0
+24,2024-03-14,2,Australia,India,37,6,0
+24,2024-03-14,2,Australia,India,38,9,0
+24,2024-03-14,2,Australia,India,39,8,0
+24,2024-03-14,2,Australia,India,40,1,0
+24,2024-03-14,2,Australia,India,41,7,0
+24,2024-03-14,2,Australia,India,42,6,0
+24,2024-03-14,2,Australia,India,43,15,0
+24,2024-03-14,2,Australia,India,44,5,0
+24,2024-03-14,2,Australia,India,45,10,1
+24,2024-03-14,2,Australia,India,46,8,0
+24,2024-03-14,2,Australia,India,47,10,0
+24,2024-03-14,2,Australia,India,48,5,0
+25,2024-03-17,1,Pakistan,New Zealand,1,6,0
+25,2024-03-17,1,Pakistan,New Zealand,2,3,0
+25,2024-03-17,1,Pakistan,New Zealand,3,10,0
+25,2024-03-17,1,Pakistan,New Zealand,4,6,0
+25,2024-03-17,1,Pakistan,New Zealand,5,4,0
+25,2024-03-17,1,Pakistan,New Zealand,6,10,0
+25,2024-03-17,1,Pakistan,New Zealand,7,5,0
+25,2024-03-17,1,Pakistan,New Zealand,8,6,0
+25,2024-03-17,1,Pakistan,New Zealand,9,6,0
+25,2024-03-17,1,Pakistan,New Zealand,10,3,0
+25,2024-03-17,1,Pakistan,New Zealand,11,4,0
+25,2024-03-17,1,Pakistan,New Zealand,12,3,1
+25,2024-03-17,1,Pakistan,New Zealand,13,5,0
+25,2024-03-17,1,Pakistan,New Zealand,14,3,0
+25,2024-03-17,1,Pakistan,New Zealand,15,7,0
+25,2024-03-17,1,Pakistan,New Zealand,16,1,0
+25,2024-03-17,1,Pakistan,New Zealand,17,4,0
+25,2024-03-17,1,Pakistan,New Zealand,18,5,0
+25,2024-03-17,1,Pakistan,New Zealand,19,1,0
+25,2024-03-17,1,Pakistan,New Zealand,20,3,1
+25,2024-03-17,1,Pakistan,New Zealand,21,3,2
+25,2024-03-17,1,Pakistan,New Zealand,22,6,0
+25,2024-03-17,1,Pakistan,New Zealand,23,5,0
+25,2024-03-17,1,Pakistan,New Zealand,24,4,0
+25,2024-03-17,1,Pakistan,New Zealand,25,2,0
+25,2024-03-17,1,Pakistan,New Zealand,26,2,0
+25,2024-03-17,1,Pakistan,New Zealand,27,4,2
+25,2024-03-17,1,Pakistan,New Zealand,28,9,0
+25,2024-03-17,1,Pakistan,New Zealand,29,6,0
+25,2024-03-17,1,Pakistan,New Zealand,30,4,0
+25,2024-03-17,1,Pakistan,New Zealand,31,4,0
+25,2024-03-17,1,Pakistan,New Zealand,32,5,0
+25,2024-03-17,1,Pakistan,New Zealand,33,5,0
+25,2024-03-17,1,Pakistan,New Zealand,34,3,0
+25,2024-03-17,1,Pakistan,New Zealand,35,10,0
+25,2024-03-17,1,Pakistan,New Zealand,36,8,0
+25,2024-03-17,1,Pakistan,New Zealand,37,4,0
+25,2024-03-17,1,Pakistan,New Zealand,38,4,2
+25,2024-03-17,1,Pakistan,New Zealand,39,5,0
+25,2024-03-17,1,Pakistan,New Zealand,40,4,0
+25,2024-03-17,1,Pakistan,New Zealand,41,5,1
+25,2024-03-17,1,Pakistan,New Zealand,42,8,0
+25,2024-03-17,1,Pakistan,New Zealand,43,9,0
+25,2024-03-17,1,Pakistan,New Zealand,44,7,0
+25,2024-03-17,1,Pakistan,New Zealand,45,4,0
+25,2024-03-17,1,Pakistan,New Zealand,46,6,1
+25,2024-03-17,2,New Zealand,Pakistan,1,5,1
+25,2024-03-17,2,New Zealand,Pakistan,2,8,0
+25,2024-03-17,2,New Zealand,Pakistan,3,3,0
+25,2024-03-17,2,New Zealand,Pakistan,4,3,0
+25,2024-03-17,2,New Zealand,Pakistan,5,5,0
+25,2024-03-17,2,New Zealand,Pakistan,6,4,0
+25,2024-03-17,2,New Zealand,Pakistan,7,3,0
+25,2024-03-17,2,New Zealand,Pakistan,8,4,0
+25,2024-03-17,2,New Zealand,Pakistan,9,14,0
+25,2024-03-17,2,New Zealand,Pakistan,10,9,0
+25,2024-03-17,2,New Zealand,Pakistan,11,4,1
+25,2024-03-17,2,New Zealand,Pakistan,12,2,0
+25,2024-03-17,2,New Zealand,Pakistan,13,5,0
+25,2024-03-17,2,New Zealand,Pakistan,14,6,0
+25,2024-03-17,2,New Zealand,Pakistan,15,4,0
+25,2024-03-17,2,New Zealand,Pakistan,16,4,0
+25,2024-03-17,2,New Zealand,Pakistan,17,5,0
+25,2024-03-17,2,New Zealand,Pakistan,18,4,0
+25,2024-03-17,2,New Zealand,Pakistan,19,5,0
+25,2024-03-17,2,New Zealand,Pakistan,20,5,0
+25,2024-03-17,2,New Zealand,Pakistan,21,7,0
+25,2024-03-17,2,New Zealand,Pakistan,22,4,0
+25,2024-03-17,2,New Zealand,Pakistan,23,7,0
+25,2024-03-17,2,New Zealand,Pakistan,24,1,0
+25,2024-03-17,2,New Zealand,Pakistan,25,7,1
+25,2024-03-17,2,New Zealand,Pakistan,26,7,0
+25,2024-03-17,2,New Zealand,Pakistan,27,2,0
+25,2024-03-17,2,New Zealand,Pakistan,28,1,0
+25,2024-03-17,2,New Zealand,Pakistan,29,4,0
+25,2024-03-17,2,New Zealand,Pakistan,30,6,0
+25,2024-03-17,2,New Zealand,Pakistan,31,5,0
+25,2024-03-17,2,New Zealand,Pakistan,32,5,0
+25,2024-03-17,2,New Zealand,Pakistan,33,7,0
+25,2024-03-17,2,New Zealand,Pakistan,34,5,0
+25,2024-03-17,2,New Zealand,Pakistan,35,4,0
+25,2024-03-17,2,New Zealand,Pakistan,36,8,0
+25,2024-03-17,2,New Zealand,Pakistan,37,6,0
+25,2024-03-17,2,New Zealand,Pakistan,38,6,1
+25,2024-03-17,2,New Zealand,Pakistan,39,6,0
+25,2024-03-17,2,New Zealand,Pakistan,40,5,0
+25,2024-03-17,2,New Zealand,Pakistan,41,9,1
+25,2024-03-17,2,New Zealand,Pakistan,42,9,0
+25,2024-03-17,2,New Zealand,Pakistan,43,6,0
+25,2024-03-17,2,New Zealand,Pakistan,44,7,2
+26,2024-03-20,1,Pakistan,India,1,6,0
+26,2024-03-20,1,Pakistan,India,2,2,0
+26,2024-03-20,1,Pakistan,India,3,5,1
+26,2024-03-20,1,Pakistan,India,4,6,0
+26,2024-03-20,1,Pakistan,India,5,7,0
+26,2024-03-20,1,Pakistan,India,6,6,0
+26,2024-03-20,1,Pakistan,India,7,4,1
+26,2024-03-20,1,Pakistan,India,8,3,0
+26,2024-03-20,1,Pakistan,India,9,2,0
+26,2024-03-20,1,Pakistan,India,10,5,0
+26,2024-03-20,1,Pakistan,India,11,3,1
+26,2024-03-20,1,Pakistan,India,12,6,0
+26,2024-03-20,1,Pakistan,India,13,4,0
+26,2024-03-20,1,Pakistan,India,14,6,1
+26,2024-03-20,1,Pakistan,India,15,1,0
+26,2024-03-20,1,Pakistan,India,16,2,2
+26,2024-03-20,1,Pakistan,India,17,7,0
+26,2024-03-20,1,Pakistan,India,18,4,0
+26,2024-03-20,1,Pakistan,India,19,2,0
+26,2024-03-20,1,Pakistan,India,20,2,0
+26,2024-03-20,1,Pakistan,India,21,4,0
+26,2024-03-20,1,Pakistan,India,22,4,0
+26,2024-03-20,1,Pakistan,India,23,4,0
+26,2024-03-20,1,Pakistan,India,24,2,0
+26,2024-03-20,1,Pakistan,India,25,2,0
+26,2024-03-20,1,Pakistan,India,26,7,0
+26,2024-03-20,1,Pakistan,India,27,0,0
+26,2024-03-20,1,Pakistan,India,28,4,0
+26,2024-03-20,1,Pakistan,India,29,5,0
+26,2024-03-20,1,Pakistan,India,30,9,0
+26,2024-03-20,1,Pakistan,India,31,4,0
+26,2024-03-20,1,Pakistan,India,32,2,0
+26,2024-03-20,1,Pakistan,India,33,2,0
+26,2024-03-20,1,Pakistan,India,34,1,0
+26,2024-03-20,1,Pakistan,India,35,5,0
+26,2024-03-20,1,Pakistan,India,36,3,0
+26,2024-03-20,1,Pakistan,India,37,7,0
+26,2024-03-20,1,Pakistan,India,38,3,0
+26,2024-03-20,1,Pakistan,India,39,3,0
+26,2024-03-20,1,Pakistan,India,40,2,0
+26,2024-03-20,1,Pakistan,India,41,4,1
+26,2024-03-20,1,Pakistan,India,42,6,2
+26,2024-03-20,1,Pakistan,India,43,7,1
+26,2024-03-20,2,India,Pakistan,1,4,0
+26,2024-03-20,2,India,Pakistan,2,5,0
+26,2024-03-20,2,India,Pakistan,3,6,0
+26,2024-03-20,2,India,Pakistan,4,2,0
+26,2024-03-20,2,India,Pakistan,5,5,0
+26,2024-03-20,2,India,Pakistan,6,9,1
+26,2024-03-20,2,India,Pakistan,7,1,0
+26,2024-03-20,2,India,Pakistan,8,6,0
+26,2024-03-20,2,India,Pakistan,9,4,0
+26,2024-03-20,2,India,Pakistan,10,5,0
+26,2024-03-20,2,India,Pakistan,11,5,0
+26,2024-03-20,2,India,Pakistan,12,6,0
+26,2024-03-20,2,India,Pakistan,13,0,0
+26,2024-03-20,2,India,Pakistan,14,8,0
+26,2024-03-20,2,India,Pakistan,15,5,0
+26,2024-03-20,2,India,Pakistan,16,5,1
+26,2024-03-20,2,India,Pakistan,17,6,0
+26,2024-03-20,2,India,Pakistan,18,10,0
+26,2024-03-20,2,India,Pakistan,19,5,0
+26,2024-03-20,2,India,Pakistan,20,4,0
+26,2024-03-20,2,India,Pakistan,21,5,0
+26,2024-03-20,2,India,Pakistan,22,9,1
+26,2024-03-20,2,India,Pakistan,23,5,0
+26,2024-03-20,2,India,Pakistan,24,6,0
+26,2024-03-20,2,India,Pakistan,25,8,0
+26,2024-03-20,2,India,Pakistan,26,4,0
+26,2024-03-20,2,India,Pakistan,27,2,0
+26,2024-03-20,2,India,Pakistan,28,9,0
+26,2024-03-20,2,India,Pakistan,29,4,0
+26,2024-03-20,2,India,Pakistan,30,6,1
+26,2024-03-20,2,India,Pakistan,31,4,0
+26,2024-03-20,2,India,Pakistan,32,4,0
+26,2024-03-20,2,India,Pakistan,33,4,0
+26,2024-03-20,2,India,Pakistan,34,9,0
+27,2024-03-23,1,Australia,South Africa,1,4,0
+27,2024-03-23,1,Australia,South Africa,2,6,0
+27,2024-03-23,1,Australia,South Africa,3,4,0
+27,2024-03-23,1,Australia,South Africa,4,5,0
+27,2024-03-23,1,Australia,South Africa,5,6,0
+27,2024-03-23,1,Australia,South Africa,6,9,0
+27,2024-03-23,1,Australia,South Africa,7,9,0
+27,2024-03-23,1,Australia,South Africa,8,7,0
+27,2024-03-23,1,Australia,South Africa,9,6,0
+27,2024-03-23,1,Australia,South Africa,10,12,0
+27,2024-03-23,1,Australia,South Africa,11,11,0
+27,2024-03-23,1,Australia,South Africa,12,3,0
+27,2024-03-23,1,Australia,South Africa,13,7,1
+27,2024-03-23,1,Australia,South Africa,14,7,1
+27,2024-03-23,1,Australia,South Africa,15,7,0
+27,2024-03-23,1,Australia,South Africa,16,6,0
+27,2024-03-23,1,Australia,South Africa,17,7,0
+27,2024-03-23,1,Australia,South Africa,18,5,0
+27,2024-03-23,1,Australia,South Africa,19,5,0
+27,2024-03-23,1,Australia,South Africa,20,5,0
+27,2024-03-23,1,Australia,South Africa,21,1,0
+27,2024-03-23,1,Australia,South Africa,22,5,0
+27,2024-03-23,1,Australia,South Africa,23,3,0
+27,2024-03-23,1,Australia,South Africa,24,6,1
+27,2024-03-23,1,Australia,South Africa,25,3,0
+27,2024-03-23,1,Australia,South Africa,26,6,0
+27,2024-03-23,1,Australia,South Africa,27,5,0
+27,2024-03-23,1,Australia,South Africa,28,3,0
+27,2024-03-23,1,Australia,South Africa,29,2,0
+27,2024-03-23,1,Australia,South Africa,30,6,0
+27,2024-03-23,1,Australia,South Africa,31,6,0
+27,2024-03-23,1,Australia,South Africa,32,8,0
+27,2024-03-23,1,Australia,South Africa,33,3,0
+27,2024-03-23,1,Australia,South Africa,34,3,0
+27,2024-03-23,1,Australia,South Africa,35,5,0
+27,2024-03-23,1,Australia,South Africa,36,4,0
+27,2024-03-23,1,Australia,South Africa,37,2,1
+27,2024-03-23,1,Australia,South Africa,38,5,0
+27,2024-03-23,1,Australia,South Africa,39,8,0
+27,2024-03-23,1,Australia,South Africa,40,6,0
+27,2024-03-23,1,Australia,South Africa,41,11,0
+27,2024-03-23,1,Australia,South Africa,42,12,0
+27,2024-03-23,1,Australia,South Africa,43,7,0
+27,2024-03-23,1,Australia,South Africa,44,8,0
+27,2024-03-23,1,Australia,South Africa,45,4,1
+27,2024-03-23,1,Australia,South Africa,46,8,1
+27,2024-03-23,1,Australia,South Africa,47,10,0
+27,2024-03-23,1,Australia,South Africa,48,6,1
+27,2024-03-23,1,Australia,South Africa,49,15,0
+27,2024-03-23,1,Australia,South Africa,50,7,0
+27,2024-03-23,2,South Africa,Australia,1,3,0
+27,2024-03-23,2,South Africa,Australia,2,5,0
+27,2024-03-23,2,South Africa,Australia,3,4,0
+27,2024-03-23,2,South Africa,Australia,4,5,0
+27,2024-03-23,2,South Africa,Australia,5,5,1
+27,2024-03-23,2,South Africa,Australia,6,5,0
+27,2024-03-23,2,South Africa,Australia,7,7,0
+27,2024-03-23,2,South Africa,Australia,8,6,0
+27,2024-03-23,2,South Africa,Australia,9,5,0
+27,2024-03-23,2,South Africa,Australia,10,1,1
+27,2024-03-23,2,South Africa,Australia,11,4,0
+27,2024-03-23,2,South Africa,Australia,12,6,0
+27,2024-03-23,2,South Africa,Australia,13,3,1
+27,2024-03-23,2,South Africa,Australia,14,4,0
+27,2024-03-23,2,South Africa,Australia,15,4,0
+27,2024-03-23,2,South Africa,Australia,16,8,0
+27,2024-03-23,2,South Africa,Australia,17,9,0
+27,2024-03-23,2,South Africa,Australia,18,4,1
+27,2024-03-23,2,South Africa,Australia,19,8,0
+27,2024-03-23,2,South Africa,Australia,20,3,0
+27,2024-03-23,2,South Africa,Australia,21,1,0
+27,2024-03-23,2,South Africa,Australia,22,3,0
+27,2024-03-23,2,South Africa,Australia,23,6,0
+27,2024-03-23,2,South Africa,Australia,24,2,0
+27,2024-03-23,2,South Africa,Australia,25,6,0
+27,2024-03-23,2,South Africa,Australia,26,3,1
+27,2024-03-23,2,South Africa,Australia,27,3,1
+27,2024-03-23,2,South Africa,Australia,28,4,0
+27,2024-03-23,2,South Africa,Australia,29,3,0
+27,2024-03-23,2,South Africa,Australia,30,4,0
+27,2024-03-23,2,South Africa,Australia,31,5,0
+27,2024-03-23,2,South Africa,Australia,32,7,0
+27,2024-03-23,2,South Africa,Australia,33,6,0
+27,2024-03-23,2,South Africa,Australia,34,5,0
+27,2024-03-23,2,South Africa,Australia,35,10,0
+27,2024-03-23,2,South Africa,Australia,36,8,1
+27,2024-03-23,2,South Africa,Australia,37,4,0
+27,2024-03-23,2,South Africa,Australia,38,5,0
+27,2024-03-23,2,South Africa,Australia,39,2,0
+27,2024-03-23,2,South Africa,Australia,40,9,0
+27,2024-03-23,2,South Africa,Australia,41,5,0
+27,2024-03-23,2,South Africa,Australia,42,9,1
+27,2024-03-23,2,South Africa,Australia,43,6,0
+27,2024-03-23,2,South Africa,Australia,44,6,0
+27,2024-03-23,2,South Africa,Australia,45,5,2
+28,2024-03-26,1,New Zealand,India,1,2,0
+28,2024-03-26,1,New Zealand,India,2,6,0
+28,2024-03-26,1,New Zealand,India,3,3,0
+28,2024-03-26,1,New Zealand,India,4,4,0
+28,2024-03-26,1,New Zealand,India,5,6,0
+28,2024-03-26,1,New Zealand,India,6,9,0
+28,2024-03-26,1,New Zealand,India,7,2,0
+28,2024-03-26,1,New Zealand,India,8,4,0
+28,2024-03-26,1,New Zealand,India,9,5,0
+28,2024-03-26,1,New Zealand,India,10,4,1
+28,2024-03-26,1,New Zealand,India,11,4,1
+28,2024-03-26,1,New Zealand,India,12,7,0
+28,2024-03-26,1,New Zealand,India,13,6,1
+28,2024-03-26,1,New Zealand,India,14,5,0
+28,2024-03-26,1,New Zealand,India,15,5,0
+28,2024-03-26,1,New Zealand,India,16,5,0
+28,2024-03-26,1,New Zealand,India,17,3,0
+28,2024-03-26,1,New Zealand,India,18,9,1
+28,2024-03-26,1,New Zealand,India,19,3,0
+28,2024-03-26,1,New Zealand,India,20,4,0
+28,2024-03-26,1,New Zealand,India,21,3,1
+28,2024-03-26,1,New Zealand,India,22,2,1
+28,2024-03-26,1,New Zealand,India,23,2,0
+28,2024-03-26,1,New Zealand,India,24,3,0
+28,2024-03-26,1,New Zealand,India,25,4,0
+28,2024-03-26,1,New Zealand,India,26,4,1
+28,2024-03-26,1,New Zealand,India,27,6,0
+28,2024-03-26,1,New Zealand,India,28,4,0
+28,2024-03-26,1,New Zealand,India,29,2,0
+28,2024-03-26,1,New Zealand,India,30,2,0
+28,2024-03-26,1,New Zealand,India,31,3,0
+28,2024-03-26,1,New Zealand,India,32,2,1
+28,2024-03-26,1,New Zealand,India,33,1,0
+28,2024-03-26,1,New Zealand,India,34,3,0
+28,2024-03-26,1,New Zealand,India,35,2,2
+28,2024-03-26,2,India,New Zealand,1,3,0
+28,2024-03-26,2,India,New Zealand,2,7,0
+28,2024-03-26,2,India,New Zealand,3,5,0
+28,2024-03-26,2,India,New Zealand,4,4,0
+28,2024-03-26,2,India,New Zealand,5,7,0
+28,2024-03-26,2,India,New Zealand,6,8,0
+28,2024-03-26,2,India,New Zealand,7,4,0
+28,2024-03-26,2,India,New Zealand,8,9,0
+28,2024-03-26,2,India,New Zealand,9,6,0
+28,2024-03-26,2,India,New Zealand,10,5,0
+28,2024-03-26,2,India,New Zealand,11,5,0
+28,2024-03-26,2,India,New Zealand,12,7,0
+28,2024-03-26,2,India,New Zealand,13,4,0
+28,2024-03-26,2,India,New Zealand,14,8,0
+28,2024-03-26,2,India,New Zealand,15,5,0
+28,2024-03-26,2,India,New Zealand,16,5,0
+28,2024-03-26,2,India,New Zealand,17,10,0
+28,2024-03-26,2,India,New Zealand,18,5,0
+28,2024-03-26,2,India,New Zealand,19,4,0
+28,2024-03-26,2,India,New Zealand,20,5,2
+28,2024-03-26,2,India,New Zealand,21,7,1
+28,2024-03-26,2,India,New Zealand,22,6,0
+28,2024-03-26,2,India,New Zealand,23,1,0
+28,2024-03-26,2,India,New Zealand,24,6,0
+28,2024-03-26,2,India,New Zealand,25,3,0
+28,2024-03-26,2,India,New Zealand,26,3,0
+29,2024-03-29,1,India,Pakistan,1,8,0
+29,2024-03-29,1,India,Pakistan,2,6,0
+29,2024-03-29,1,India,Pakistan,3,2,0
+29,2024-03-29,1,India,Pakistan,4,6,0
+29,2024-03-29,1,India,Pakistan,5,9,0
+29,2024-03-29,1,India,Pakistan,6,7,0
+29,2024-03-29,1,India,Pakistan,7,8,0
+29,2024-03-29,1,India,Pakistan,8,10,0
+29,2024-03-29,1,India,Pakistan,9,3,0
+29,2024-03-29,1,India,Pakistan,10,1,1
+29,2024-03-29,1,India,Pakistan,11,6,0
+29,2024-03-29,1,India,Pakistan,12,8,0
+29,2024-03-29,1,India,Pakistan,13,2,0
+29,2024-03-29,1,India,Pakistan,14,5,0
+29,2024-03-29,1,India,Pakistan,15,5,0
+29,2024-03-29,1,India,Pakistan,16,5,0
+29,2024-03-29,1,India,Pakistan,17,3,0
+29,2024-03-29,1,India,Pakistan,18,5,0
+29,2024-03-29,1,India,Pakistan,19,5,0
+29,2024-03-29,1,India,Pakistan,20,11,0
+29,2024-03-29,1,India,Pakistan,21,5,0
+29,2024-03-29,1,India,Pakistan,22,6,0
+29,2024-03-29,1,India,Pakistan,23,7,0
+29,2024-03-29,1,India,Pakistan,24,8,1
+29,2024-03-29,1,India,Pakistan,25,5,0
+29,2024-03-29,1,India,Pakistan,26,8,0
+29,2024-03-29,1,India,Pakistan,27,4,1
+29,2024-03-29,1,India,Pakistan,28,7,0
+29,2024-03-29,1,India,Pakistan,29,5,0
+29,2024-03-29,1,India,Pakistan,30,8,1
+29,2024-03-29,1,India,Pakistan,31,8,0
+29,2024-03-29,1,India,Pakistan,32,5,0
+29,2024-03-29,1,India,Pakistan,33,7,0
+29,2024-03-29,1,India,Pakistan,34,3,0
+29,2024-03-29,1,India,Pakistan,35,5,0
+29,2024-03-29,1,India,Pakistan,36,5,0
+29,2024-03-29,1,India,Pakistan,37,4,0
+29,2024-03-29,1,India,Pakistan,38,3,1
+29,2024-03-29,1,India,Pakistan,39,0,0
+29,2024-03-29,1,India,Pakistan,40,8,0
+29,2024-03-29,1,India,Pakistan,41,7,0
+29,2024-03-29,1,India,Pakistan,42,7,0
+29,2024-03-29,1,India,Pakistan,43,13,0
+29,2024-03-29,1,India,Pakistan,44,5,1
+29,2024-03-29,1,India,Pakistan,45,8,0
+29,2024-03-29,1,India,Pakistan,46,7,0
+29,2024-03-29,1,India,Pakistan,47,9,0
+29,2024-03-29,1,India,Pakistan,48,10,0
+29,2024-03-29,1,India,Pakistan,49,15,1
+29,2024-03-29,1,India,Pakistan,50,10,0
+29,2024-03-29,2,Pakistan,India,1,5,0
+29,2024-03-29,2,Pakistan,India,2,6,0
+29,2024-03-29,2,Pakistan,India,3,8,1
+29,2024-03-29,2,Pakistan,India,4,3,0
+29,2024-03-29,2,Pakistan,India,5,1,0
+29,2024-03-29,2,Pakistan,India,6,1,0
+29,2024-03-29,2,Pakistan,India,7,5,0
+29,2024-03-29,2,Pakistan,India,8,2,1
+29,2024-03-29,2,Pakistan,India,9,4,0
+29,2024-03-29,2,Pakistan,India,10,5,0
+29,2024-03-29,2,Pakistan,India,11,6,0
+29,2024-03-29,2,Pakistan,India,12,2,0
+29,2024-03-29,2,Pakistan,India,13,6,0
+29,2024-03-29,2,Pakistan,India,14,9,1
+29,2024-03-29,2,Pakistan,India,15,9,0
+29,2024-03-29,2,Pakistan,India,16,5,0
+29,2024-03-29,2,Pakistan,India,17,4,0
+29,2024-03-29,2,Pakistan,India,18,8,1
+29,2024-03-29,2,Pakistan,India,19,3,0
+29,2024-03-29,2,Pakistan,India,20,3,0
+29,2024-03-29,2,Pakistan,India,21,8,0
+29,2024-03-29,2,Pakistan,India,22,5,0
+29,2024-03-29,2,Pakistan,India,23,6,0
+29,2024-03-29,2,Pakistan,India,24,4,0
+29,2024-03-29,2,Pakistan,India,25,6,0
+29,2024-03-29,2,Pakistan,India,26,3,2
+29,2024-03-29,2,Pakistan,India,27,5,0
+29,2024-03-29,2,Pakistan,India,28,4,0
+29,2024-03-29,2,Pakistan,India,29,3,0
+29,2024-03-29,2,Pakistan,India,30,6,0
+29,2024-03-29,2,Pakistan,India,31,2,1
+29,2024-03-29,2,Pakistan,India,32,6,0
+29,2024-03-29,2,Pakistan,India,33,3,0
+29,2024-03-29,2,Pakistan,India,34,1,0
+29,2024-03-29,2,Pakistan,India,35,5,0
+29,2024-03-29,2,Pakistan,India,36,3,0
+29,2024-03-29,2,Pakistan,India,37,1,0
+29,2024-03-29,2,Pakistan,India,38,3,0
+29,2024-03-29,2,Pakistan,India,39,7,0
+29,2024-03-29,2,Pakistan,India,40,5,0
+29,2024-03-29,2,Pakistan,India,41,7,0
+29,2024-03-29,2,Pakistan,India,42,5,0
+29,2024-03-29,2,Pakistan,India,43,7,0
+29,2024-03-29,2,Pakistan,India,44,11,0
+29,2024-03-29,2,Pakistan,India,45,10,0
+29,2024-03-29,2,Pakistan,India,46,6,1
+29,2024-03-29,2,Pakistan,India,47,9,2
+30,2024-04-01,1,England,India,1,5,1
+30,2024-04-01,1,England,India,2,4,0
+30,2024-04-01,1,England,India,3,6,0
+30,2024-04-01,1,England,India,4,5,0
+30,2024-04-01,1,England,India,5,7,0
+30,2024-04-01,1,England,India,6,3,0
+30,2024-04-01,1,England,India,7,6,0
+30,2024-04-01,1,England,India,8,5,1
+30,2024-04-01,1,England,India,9,6,0
+30,2024-04-01,1,England,India,10,5,1
+30,2024-04-01,1,England,India,11,5,0
+30,2024-04-01,1,England,India,12,12,0
+30,2024-04-01,1,England,India,13,3,0
+30,2024-04-01,1,England,India,14,3,0
+30,2024-04-01,1,England,India,15,5,0
+30,2024-04-01,1,England,India,16,9,0
+30,2024-04-01,1,England,India,17,1,0
+30,2024-04-01,1,England,India,18,4,0
+30,2024-04-01,1,England,India,19,11,0
+30,2024-04-01,1,England,India,20,5,0
+30,2024-04-01,1,England,India,21,4,1
+30,2024-04-01,1,England,India,22,3,0
+30,2024-04-01,1,England,India,23,9,1
+30,2024-04-01,1,England,India,24,4,0
+30,2024-04-01,1,England,India,25,3,0
+30,2024-04-01,1,England,India,26,5,0
+30,2024-04-01,1,England,India,27,5,0
+30,2024-04-01,1,England,India,28,3,0
+30,2024-04-01,1,England,India,29,6,0
+30,2024-04-01,1,England,India,30,4,0
+30,2024-04-01,1,England,India,31,5,1
+30,2024-04-01,1,England,India,32,5,0
+30,2024-04-01,1,England,India,33,4,0
+30,2024-04-01,1,England,India,34,2,2
+30,2024-04-01,1,England,India,35,7,0
+30,2024-04-01,1,England,India,36,4,0
+30,2024-04-01,1,England,India,37,5,0
+30,2024-04-01,1,England,India,38,4,1
+30,2024-04-01,1,England,India,39,4,0
+30,2024-04-01,1,England,India,40,3,0
+30,2024-04-01,1,England,India,41,4,1
+30,2024-04-01,2,India,England,1,9,0
+30,2024-04-01,2,India,England,2,8,1
+30,2024-04-01,2,India,England,3,11,0
+30,2024-04-01,2,India,England,4,3,0
+30,2024-04-01,2,India,England,5,7,0
+30,2024-04-01,2,India,England,6,5,0
+30,2024-04-01,2,India,England,7,7,0
+30,2024-04-01,2,India,England,8,5,0
+30,2024-04-01,2,India,England,9,8,0
+30,2024-04-01,2,India,England,10,6,0
+30,2024-04-01,2,India,England,11,5,0
+30,2024-04-01,2,India,England,12,8,1
+30,2024-04-01,2,India,England,13,4,0
+30,2024-04-01,2,India,England,14,7,0
+30,2024-04-01,2,India,England,15,3,0
+30,2024-04-01,2,India,England,16,6,0
+30,2024-04-01,2,India,England,17,9,0
+30,2024-04-01,2,India,England,18,7,0
+30,2024-04-01,2,India,England,19,2,0
+30,2024-04-01,2,India,England,20,6,0
+30,2024-04-01,2,India,England,21,10,0
+30,2024-04-01,2,India,England,22,6,0
+30,2024-04-01,2,India,England,23,8,0
+30,2024-04-01,2,India,England,24,5,0
+30,2024-04-01,2,India,England,25,3,0
+30,2024-04-01,2,India,England,26,5,0
+30,2024-04-01,2,India,England,27,3,0
+30,2024-04-01,2,India,England,28,7,0
+30,2024-04-01,2,India,England,29,4,0
+30,2024-04-01,2,India,England,30,5,0
+30,2024-04-01,2,India,England,31,3,0
+30,2024-04-01,2,India,England,32,6,0
+30,2024-04-01,2,India,England,33,3,0
+30,2024-04-01,2,India,England,34,7,0
+30,2024-04-01,2,India,England,35,9,0

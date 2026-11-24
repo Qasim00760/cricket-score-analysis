@@ -1,0 +1,31 @@
+match_id,date,batting_first,score_1,chasing,score_2,winner,margin,won_by
+1,2024-01-05,England,302/3 (50 ov),South Africa,295/5 (50 ov),England,7 runs,Batting first
+2,2024-01-08,England,132/10 (34 ov),Pakistan,137/5 (26 ov),Pakistan,5 wickets,Chasing
+3,2024-01-11,Australia,292/6 (50 ov),Pakistan,253/7 (50 ov),Australia,39 runs,Batting first
+4,2024-01-14,Pakistan,213/10 (46 ov),South Africa,216/2 (36 ov),South Africa,8 wickets,Chasing
+5,2024-01-17,New Zealand,279/7 (50 ov),England,284/5 (49 ov),England,5 wickets,Chasing
+6,2024-01-20,New Zealand,290/5 (50 ov),Pakistan,245/4 (50 ov),New Zealand,45 runs,Batting first
+7,2024-01-23,South Africa,209/10 (45 ov),England,212/5 (43 ov),England,5 wickets,Chasing
+8,2024-01-26,Australia,295/8 (50 ov),New Zealand,272/8 (50 ov),Australia,23 runs,Batting first
+9,2024-01-29,Pakistan,257/2 (50 ov),England,268/4 (47 ov),England,6 wickets,Chasing
+10,2024-02-01,South Africa,286/10 (50 ov),Pakistan,258/10 (48 ov),South Africa,28 runs,Batting first
+11,2024-02-04,South Africa,266/9 (50 ov),New Zealand,248/8 (50 ov),South Africa,18 runs,Batting first
+12,2024-02-07,England,224/10 (43 ov),New Zealand,231/5 (43 ov),New Zealand,5 wickets,Chasing
+13,2024-02-10,Australia,257/8 (50 ov),India,261/9 (48 ov),India,1 wickets,Chasing
+14,2024-02-13,Pakistan,249/9 (50 ov),Australia,242/10 (47 ov),Pakistan,7 runs,Batting first
+15,2024-02-16,New Zealand,241/10 (46 ov),South Africa,250/7 (48 ov),South Africa,3 wickets,Chasing
+16,2024-02-19,England,290/6 (50 ov),Australia,228/10 (43 ov),England,62 runs,Batting first
+17,2024-02-22,India,306/3 (50 ov),New Zealand,261/8 (50 ov),India,45 runs,Batting first
+18,2024-02-25,India,287/5 (50 ov),South Africa,276/9 (50 ov),India,11 runs,Batting first
+19,2024-02-28,Australia,330/5 (50 ov),England,283/6 (50 ov),Australia,47 runs,Batting first
+20,2024-03-02,South Africa,247/9 (50 ov),Australia,253/2 (41 ov),Australia,8 wickets,Chasing
+21,2024-03-05,India,333/7 (50 ov),England,265/5 (50 ov),India,68 runs,Batting first
+22,2024-03-08,South Africa,250/10 (50 ov),India,255/4 (47 ov),India,6 wickets,Chasing
+23,2024-03-11,New Zealand,225/8 (50 ov),Australia,233/7 (41 ov),Australia,3 wickets,Chasing
+24,2024-03-14,India,260/10 (49 ov),Australia,261/4 (48 ov),Australia,6 wickets,Chasing
+25,2024-03-17,Pakistan,231/10 (46 ov),New Zealand,236/7 (44 ov),New Zealand,3 wickets,Chasing
+26,2024-03-20,Pakistan,173/10 (43 ov),India,180/4 (34 ov),India,6 wickets,Chasing
+27,2024-03-23,Australia,309/7 (50 ov),South Africa,226/10 (45 ov),Australia,83 runs,Batting first
+28,2024-03-26,New Zealand,139/10 (35 ov),India,142/3 (26 ov),India,7 wickets,Chasing
+29,2024-03-29,India,317/7 (50 ov),Pakistan,236/10 (47 ov),India,81 runs,Batting first
+30,2024-04-01,England,203/10 (41 ov),India,210/2 (35 ov),India,8 wickets,Chasing

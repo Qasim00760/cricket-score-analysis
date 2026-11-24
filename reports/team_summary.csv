@@ -1,0 +1,7 @@
+team,matches,wins,win_%,avg_score,highest,lowest,score_std,run_rate,avg_wickets_lost,economy,avg_wickets_taken
+Australia,10,7,70.0,270.0,330,228,34.5,5.7,6.7,5.2,8.2
+India,10,9,90.0,255.1,333,142,61.5,5.8,5.4,5.0,8.4
+South Africa,10,4,40.0,252.1,295,209,29.1,5.3,8.1,5.5,6.4
+England,10,5,50.0,246.3,302,132,52.9,5.3,6.4,5.6,5.8
+New Zealand,10,3,30.0,242.2,290,139,42.2,5.1,7.6,5.5,6.6
+Pakistan,10,2,20.0,225.2,258,137,40.3,4.9,7.7,5.5,6.5
